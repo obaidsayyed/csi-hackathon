@@ -1,0 +1,23 @@
+{
+  "preload": null,
+  "including_preload_ms": 712,
+  "sample": "07-remediation",
+  "interactive": false,
+  "first_completed_scan_ms": 266,
+  "verification_ms": 118,
+  "demo_ms": 712,
+  "engine": "deterministic",
+  "comparison_engine": "deterministic",
+  "comparison_fallback_reason": "ollama_unavailable",
+  "fallback_reason": "ollama_unavailable",
+  "verification_decision": "unverified",
+  "tested_candidates": 0,
+  "sample_acceptance": false,
+  "original_unchanged": true,
+  "targets": {
+    "first_ms": 5000,
+    "demo_ms": 40000
+  },
+  "full_timing_targets_met": null,
+  "scope": "First submission through two report sets and both explanations. Excludes process startup and follow-up chat."
+}

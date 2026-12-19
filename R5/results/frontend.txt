@@ -1,0 +1,60 @@
+v24.24.0
+Chromium 158.0.8127.0
+
+> r5-islands@1.0.0 lint
+> eslint src tests --max-warnings=0
+
+
+> r5-islands@1.0.0 test
+> node --import tsx --test tests/*.test.ts
+
+✔ all bridge chains are continuous in route order (6.341422ms)
+✔ whole snapshot heart weights, floor and manual review (0.180366ms)
+✔ filter covers repeated package names beyond first page (0.972511ms)
+✔ no projection on absent, incomplete or ambiguous comparison (0.20957ms)
+✔ queued jobs are never results (0.132195ms)
+✔ SSE closes after the terminal event and ignores duplicate or outdated messages (1.225149ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 362.202023
+
+> r5-islands@1.0.0 test:legacy
+> node --import tsx --test tests/legacy/tests/*.test.ts
+
+✔ demo counters and deployment assumptions (1.533906ms)
+✔ ranking, tie break, missing requirements and apply guard (3.942023ms)
+✔ all bridge chains are continuous in route order (1.805918ms)
+✔ five valid reports in ZIP, including PDF header and machine-readable counts (126.205527ms)
+✔ passing individual upgrades do not verify an untested combination (0.493048ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 506.04199
+
+> r5-islands@1.0.0 build
+> tsc --noEmit && vite build
+
+vite v6.4.6 building for production...
+transforming...
+✓ 1043 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                                    0.72 kB │ gzip:   0.45 kB
+dist/ui-assets/press-start-2p-latin-400-normal-KLytu4cr.woff       6.33 kB
+dist/ui-assets/vt323-latin-400-normal-Dqn9ZSPj.woff                9.75 kB
+dist/ui-assets/press-start-2p-latin-400-normal-_wFEWmAB.woff2     12.51 kB
+dist/ui-assets/vt323-latin-400-normal-wDgJuOC9.woff2              17.94 kB
+dist/ui-assets/index-DxvuNFmN.css                                 20.52 kB │ gzip:   6.30 kB
+dist/ui-assets/jszip.min-DB3JsN3v.js                              97.69 kB │ gzip:  30.38 kB
+dist/ui-assets/World-M0j24AEH.js                                 152.67 kB │ gzip:  51.58 kB
+dist/ui-assets/index-CfG57fCo.js                               1,150.34 kB │ gzip: 331.89 kB
+✓ built in 6.05s

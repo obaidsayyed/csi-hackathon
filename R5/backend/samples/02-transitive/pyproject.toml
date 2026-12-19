@@ -1,0 +1,4 @@
+[project]
+name = "r5-inventory-example"
+version = "0.1.0"
+dependencies = ["requests>=2.30,<3"]

@@ -1,0 +1,2 @@
+# Compare version matching with sample 01. Not a deployment recommendation.
+requests==2.32.4

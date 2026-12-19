@@ -1,0 +1,23 @@
+# A small hand-authored metadata fixture, not an installation lock.
+version = 1
+[[package]]
+name = "requests"
+version = "2.31.0"
+dependencies = [
+   {name = "urllib3"},
+   {name = "idna"},
+   {name = "certifi"},
+   {name = "charset-normalizer"}
+]
+[[package]]
+name = "urllib3"
+version = "1.26.15"
+[[package]]
+name = "idna"
+version = "3.7"
+[[package]]
+name = "certifi"
+version = "2024.7.4"
+[[package]]
+name = "charset-normalizer"
+version = "3.3.2"

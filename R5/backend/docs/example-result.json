@@ -1,0 +1,569 @@
+{
+  "scope": "PyPI version matching only. No runtime or exploitability verdict.",
+  "summary": {
+    "packages": 5,
+    "unresolved": 0,
+    "version_matches": 15,
+    "packages_with_matches": 4,
+    "transitive": 4,
+    "incomplete_advisory_data": 0,
+    "missing_dependency_edges": 0,
+    "warning_count": 0
+  },
+  "catalog": {
+    "source": "OSV PyPI",
+    "schema": 1,
+    "source_sha256": "cb16b58c1ea89587bc2d6288c72ff77547e91506b9eb29deb786f5a11d10d422",
+    "latest_record_modified": "2026-12-19T08:30:03.453603951Z",
+    "records": 26695,
+    "entries": 31898,
+    "withdrawn_skipped": 648,
+    "packages": 13893,
+    "feeds": [],
+    "revision": "7a12332fc4c6ebc36a7d9d9edade67e7713b68f25e05a01af3eafad7a65c967a",
+    "built_utc": "2026-12-19T08:59:44.303461+00:00"
+  },
+  "manifest_fingerprint": "dd6606f0afb44586a0f71e36d91466280bc9ee31b91ec1a4921c486788fe1cdc",
+  "input": {
+    "files_seen": 3,
+    "manifests": [
+      "02-transitive/pyproject.toml",
+      "02-transitive/uv.lock"
+    ],
+    "bytes_read": 541,
+    "skipped_files": 1,
+    "cached_manifests": 0
+  },
+  "packages": [
+    {
+      "scope": "02-transitive",
+      "name": "certifi",
+      "version": "2024.7.4",
+      "relationship": "transitive",
+      "dependency_path": [
+        "requests",
+        "certifi"
+      ],
+      "path_truncated": false,
+      "evidence": [
+        {
+          "path": "02-transitive/uv.lock",
+          "role": "locked",
+          "version": "2024.7.4"
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "scope": "02-transitive",
+      "name": "charset-normalizer",
+      "version": "3.3.2",
+      "relationship": "transitive",
+      "dependency_path": [
+        "requests",
+        "charset-normalizer"
+      ],
+      "path_truncated": false,
+      "evidence": [
+        {
+          "path": "02-transitive/uv.lock",
+          "role": "locked",
+          "version": "3.3.2"
+        }
+      ],
+      "status": "no_match_in_snapshot"
+    },
+    {
+      "scope": "02-transitive",
+      "name": "idna",
+      "version": "3.7",
+      "relationship": "transitive",
+      "dependency_path": [
+        "requests",
+        "idna"
+      ],
+      "path_truncated": false,
+      "evidence": [
+        {
+          "path": "02-transitive/uv.lock",
+          "role": "locked",
+          "version": "3.7"
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "scope": "02-transitive",
+      "name": "requests",
+      "version": "2.31.0",
+      "relationship": "direct",
+      "dependency_path": [
+        "requests"
+      ],
+      "path_truncated": false,
+      "evidence": [
+        {
+          "path": "02-transitive/uv.lock",
+          "role": "locked",
+          "version": "2.31.0"
+        },
+        {
+          "path": "02-transitive/pyproject.toml",
+          "specifier": "<3,>=2.30",
+          "role": "direct"
+        }
+      ],
+      "status": "matched"
+    },
+    {
+      "scope": "02-transitive",
+      "name": "urllib3",
+      "version": "1.26.15",
+      "relationship": "transitive",
+      "dependency_path": [
+        "requests",
+        "urllib3"
+      ],
+      "path_truncated": false,
+      "evidence": [
+        {
+          "path": "02-transitive/uv.lock",
+          "role": "locked",
+          "version": "1.26.15"
+        }
+      ],
+      "status": "matched"
+    }
+  ],
+  "edges": [
+    {
+      "scope": "02-transitive",
+      "parent": "requests",
+      "parent_version": "2.31.0",
+      "dependency": "certifi",
+      "source": "02-transitive/uv.lock",
+      "in_inventory": true
+    },
+    {
+      "scope": "02-transitive",
+      "parent": "requests",
+      "parent_version": "2.31.0",
+      "dependency": "charset-normalizer",
+      "source": "02-transitive/uv.lock",
+      "in_inventory": true
+    },
+    {
+      "scope": "02-transitive",
+      "parent": "requests",
+      "parent_version": "2.31.0",
+      "dependency": "idna",
+      "source": "02-transitive/uv.lock",
+      "in_inventory": true
+    },
+    {
+      "scope": "02-transitive",
+      "parent": "requests",
+      "parent_version": "2.31.0",
+      "dependency": "urllib3",
+      "source": "02-transitive/uv.lock",
+      "in_inventory": true
+    }
+  ],
+  "findings": [
+    {
+      "advisory_id": "CVE-2026-144304",
+      "identifiers": [
+        "CVE-2026-144304",
+        "GHSA-6q48-6c7w-9gw2",
+        "PYSEC-2026-4320"
+      ],
+      "sources": [
+        "https://osv.dev/vulnerability/GHSA-6q48-6c7w-9gw2",
+        "https://osv.dev/vulnerability/PYSEC-2026-4320"
+      ],
+      "severity_labels": [
+        "CRITICAL"
+      ],
+      "published_fixes": [
+        "2026.10.18"
+      ],
+      "context": {},
+      "basis": "version_match",
+      "reachability": "not_assessed",
+      "exploitability": "not_assessed",
+      "package": "certifi",
+      "version": "2024.7.4",
+      "scope": "02-transitive",
+      "relationship": "transitive"
+    },
+    {
+      "advisory_id": "CVE-2026-45409",
+      "identifiers": [
+        "CVE-2026-45409",
+        "GHSA-65pc-fj4g-8rjx",
+        "PYSEC-2026-215"
+      ],
+      "sources": [
+        "https://osv.dev/vulnerability/GHSA-65pc-fj4g-8rjx",
+        "https://osv.dev/vulnerability/PYSEC-2026-215"
+      ],
+      "severity_labels": [
+        "MEDIUM"
+      ],
+      "published_fixes": [
+        "3.15"
+      ],
+      "context": {},
+      "basis": "version_match",
+      "reachability": "not_assessed",
+      "exploitability": "not_assessed",
+      "package": "idna",
+      "version": "3.7",
+      "scope": "02-transitive",
+      "relationship": "transitive"
+    },
+    {
+      "advisory_id": "CVE-2024-47081",
+      "identifiers": [
+        "CVE-2024-47081",
+        "GHSA-9hjg-9r4m-mvj7",
+        "PYSEC-2026-1872"
+      ],
+      "sources": [
+        "https://osv.dev/vulnerability/GHSA-9hjg-9r4m-mvj7",
+        "https://osv.dev/vulnerability/PYSEC-2026-1872"
+      ],
+      "severity_labels": [
+        "MEDIUM"
+      ],
+      "published_fixes": [
+        "2.32.4"
+      ],
+      "context": {},
+      "basis": "version_match",
+      "reachability": "not_assessed",
+      "exploitability": "not_assessed",
+      "package": "requests",
+      "version": "2.31.0",
+      "scope": "02-transitive",
+      "relationship": "direct"
+    },
+    {
+      "advisory_id": "CVE-2024-35195",
+      "identifiers": [
+        "CVE-2024-35195",
+        "GHSA-9wx4-h78v-vm56",
+        "PYSEC-2026-1873"
+      ],
+      "sources": [
+        "https://osv.dev/vulnerability/GHSA-9wx4-h78v-vm56",
+        "https://osv.dev/vulnerability/PYSEC-2026-1873"
+      ],
+      "severity_labels": [
+        "MEDIUM"
+      ],
+      "published_fixes": [
+        "2.32.0"
+      ],
+      "context": {},
+      "basis": "version_match",
+      "reachability": "not_assessed",
+      "exploitability": "not_assessed",
+      "package": "requests",
+      "version": "2.31.0",
+      "scope": "02-transitive",
+      "relationship": "direct"
+    },
+    {
+      "advisory_id": "CVE-2026-25645",
+      "identifiers": [
+        "CVE-2026-25645",
+        "GHSA-gc5v-m9x4-r6x2",
+        "PYSEC-2026-2275"
+      ],
+      "sources": [
+        "https://osv.dev/vulnerability/GHSA-gc5v-m9x4-r6x2",
+        "https://osv.dev/vulnerability/PYSEC-2026-2275"
+      ],
+      "severity_labels": [
+        "MEDIUM"
+      ],
+      "published_fixes": [
+        "2.33.0"
+      ],
+      "context": {},
+      "basis": "version_match",
+      "reachability": "not_assessed",
+      "exploitability": "not_assessed",
+      "package": "requests",
+      "version": "2.31.0",
+      "scope": "02-transitive",
+      "relationship": "direct"
+    },
+    {
+      "advisory_id": "CVE-2023-43804",
+      "identifiers": [
+        "CVE-2023-43804",
+        "GHSA-v845-jxx5-vc9f",
+        "PYSEC-2023-192"
+      ],
+      "sources": [
+        "https://osv.dev/vulnerability/GHSA-v845-jxx5-vc9f",
+        "https://osv.dev/vulnerability/PYSEC-2023-192"
+      ],
+      "severity_labels": [
+        "HIGH",
+        "MEDIUM"
+      ],
+      "published_fixes": [
+        "1.26.17",
+        "2.0.6"
+      ],
+      "context": {},
+      "basis": "version_match",
+      "reachability": "not_assessed",
+      "exploitability": "not_assessed",
+      "package": "urllib3",
+      "version": "1.26.15",
+      "scope": "02-transitive",
+      "relationship": "transitive"
+    },
+    {
+      "advisory_id": "CVE-2023-45803",
+      "identifiers": [
+        "CVE-2023-45803",
+        "GHSA-g4mx-q9vg-27p4",
+        "PYSEC-2023-212"
+      ],
+      "sources": [
+        "https://osv.dev/vulnerability/GHSA-g4mx-q9vg-27p4",
+        "https://osv.dev/vulnerability/PYSEC-2023-212"
+      ],
+      "severity_labels": [
+        "MEDIUM"
+      ],
+      "published_fixes": [
+        "1.26.18",
+        "2.0.7"
+      ],
+      "context": {},
+      "basis": "version_match",
+      "reachability": "not_assessed",
+      "exploitability": "not_assessed",
+      "package": "urllib3",
+      "version": "1.26.15",
+      "scope": "02-transitive",
+      "relationship": "transitive"
+    },
+    {
+      "advisory_id": "CVE-2026-44431",
+      "identifiers": [
+        "CVE-2026-44431",
+        "GHSA-qccp-gfcp-xxvc",
+        "PYSEC-2026-141"
+      ],
+      "sources": [
+        "https://osv.dev/vulnerability/GHSA-qccp-gfcp-xxvc",
+        "https://osv.dev/vulnerability/PYSEC-2026-141"
+      ],
+      "severity_labels": [
+        "MEDIUM"
+      ],
+      "published_fixes": [
+        "2.7.0"
+      ],
+      "context": {},
+      "basis": "version_match",
+      "reachability": "not_assessed",
+      "exploitability": "not_assessed",
+      "package": "urllib3",
+      "version": "1.26.15",
+      "scope": "02-transitive",
+      "relationship": "transitive"
+    },
+    {
+      "advisory_id": "CVE-2025-66471",
+      "identifiers": [
+        "CVE-2025-66471",
+        "GHSA-2xpw-w6gg-jr37",
+        "PYSEC-2026-1994"
+      ],
+      "sources": [
+        "https://osv.dev/vulnerability/GHSA-2xpw-w6gg-jr37",
+        "https://osv.dev/vulnerability/PYSEC-2026-1994"
+      ],
+      "severity_labels": [
+        "HIGH"
+      ],
+      "published_fixes": [
+        "2.6.0"
+      ],
+      "context": {},
+      "basis": "version_match",
+      "reachability": "not_assessed",
+      "exploitability": "not_assessed",
+      "package": "urllib3",
+      "version": "1.26.15",
+      "scope": "02-transitive",
+      "relationship": "transitive"
+    },
+    {
+      "advisory_id": "CVE-2024-37891",
+      "identifiers": [
+        "CVE-2024-37891",
+        "GHSA-34jh-p97f-mpxf",
+        "PYSEC-2026-1995"
+      ],
+      "sources": [
+        "https://osv.dev/vulnerability/GHSA-34jh-p97f-mpxf",
+        "https://osv.dev/vulnerability/PYSEC-2026-1995"
+      ],
+      "severity_labels": [
+        "MEDIUM"
+      ],
+      "published_fixes": [
+        "1.26.19",
+        "2.2.2"
+      ],
+      "context": {},
+      "basis": "version_match",
+      "reachability": "not_assessed",
+      "exploitability": "not_assessed",
+      "package": "urllib3",
+      "version": "1.26.15",
+      "scope": "02-transitive",
+      "relationship": "transitive"
+    },
+    {
+      "advisory_id": "CVE-2026-21441",
+      "identifiers": [
+        "CVE-2026-21441",
+        "GHSA-38jv-5279-wg99",
+        "PYSEC-2026-1996"
+      ],
+      "sources": [
+        "https://osv.dev/vulnerability/GHSA-38jv-5279-wg99",
+        "https://osv.dev/vulnerability/PYSEC-2026-1996"
+      ],
+      "severity_labels": [
+        "HIGH"
+      ],
+      "published_fixes": [
+        "2.6.3"
+      ],
+      "context": {},
+      "basis": "version_match",
+      "reachability": "not_assessed",
+      "exploitability": "not_assessed",
+      "package": "urllib3",
+      "version": "1.26.15",
+      "scope": "02-transitive",
+      "relationship": "transitive"
+    },
+    {
+      "advisory_id": "CVE-2025-66418",
+      "identifiers": [
+        "CVE-2025-66418",
+        "GHSA-gm62-xv2j-4w53",
+        "PYSEC-2026-1998"
+      ],
+      "sources": [
+        "https://osv.dev/vulnerability/GHSA-gm62-xv2j-4w53",
+        "https://osv.dev/vulnerability/PYSEC-2026-1998"
+      ],
+      "severity_labels": [
+        "HIGH"
+      ],
+      "published_fixes": [
+        "2.6.0"
+      ],
+      "context": {},
+      "basis": "version_match",
+      "reachability": "not_assessed",
+      "exploitability": "not_assessed",
+      "package": "urllib3",
+      "version": "1.26.15",
+      "scope": "02-transitive",
+      "relationship": "transitive"
+    },
+    {
+      "advisory_id": "CVE-2025-50181",
+      "identifiers": [
+        "CVE-2025-50181",
+        "GHSA-pq67-6m6q-mj2v",
+        "PYSEC-2026-1999"
+      ],
+      "sources": [
+        "https://osv.dev/vulnerability/GHSA-pq67-6m6q-mj2v",
+        "https://osv.dev/vulnerability/PYSEC-2026-1999"
+      ],
+      "severity_labels": [
+        "MEDIUM"
+      ],
+      "published_fixes": [
+        "2.5.0"
+      ],
+      "context": {},
+      "basis": "version_match",
+      "reachability": "not_assessed",
+      "exploitability": "not_assessed",
+      "package": "urllib3",
+      "version": "1.26.15",
+      "scope": "02-transitive",
+      "relationship": "transitive"
+    },
+    {
+      "advisory_id": "CVE-2026-97687",
+      "identifiers": [
+        "CVE-2026-97687",
+        "GHSA-8988-9cw3-xx77",
+        "PYSEC-2026-4175"
+      ],
+      "sources": [
+        "https://osv.dev/vulnerability/GHSA-8988-9cw3-xx77",
+        "https://osv.dev/vulnerability/PYSEC-2026-4175"
+      ],
+      "severity_labels": [
+        "HIGH"
+      ],
+      "published_fixes": [
+        "2.8.0"
+      ],
+      "context": {},
+      "basis": "version_match",
+      "reachability": "not_assessed",
+      "exploitability": "not_assessed",
+      "package": "urllib3",
+      "version": "1.26.15",
+      "scope": "02-transitive",
+      "relationship": "transitive"
+    },
+    {
+      "advisory_id": "CVE-2026-97689",
+      "identifiers": [
+        "CVE-2026-97689",
+        "GHSA-vxq7-64xx-v4gw",
+        "PYSEC-2026-4177"
+      ],
+      "sources": [
+        "https://osv.dev/vulnerability/GHSA-vxq7-64xx-v4gw",
+        "https://osv.dev/vulnerability/PYSEC-2026-4177"
+      ],
+      "severity_labels": [
+        "HIGH"
+      ],
+      "published_fixes": [
+        "2.8.0"
+      ],
+      "context": {},
+      "basis": "version_match",
+      "reachability": "not_assessed",
+      "exploitability": "not_assessed",
+      "package": "urllib3",
+      "version": "1.26.15",
+      "scope": "02-transitive",
+      "relationship": "transitive"
+    }
+  ],
+  "warnings": []
+}

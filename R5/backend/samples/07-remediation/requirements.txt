@@ -1,0 +1,3 @@
+# Offline verification fixture. Never install in the backend environment.
+certifi==2026.5.20
+idna==3.10
