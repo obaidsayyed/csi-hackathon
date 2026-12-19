@@ -1,0 +1,211 @@
+{
+  "source_scope": ".",
+  "catalog_revision": "7a12332fc4c6ebc36a7d9d9edade67e7713b68f25e05a01af3eafad7a65c967a",
+  "baseline_pins": {
+    "certifi": "2026.5.20",
+    "idna": "3.10"
+  },
+  "priorities": {
+    "certifi/CVE-2026-144304": {
+      "package": "certifi",
+      "advisory_id": "CVE-2026-144304",
+      "version": "2026.5.20",
+      "priority": "critical",
+      "finding_id": "a94050491f0a0fe9e067e76d"
+    },
+    "idna/CVE-2026-45409": {
+      "package": "idna",
+      "advisory_id": "CVE-2026-45409",
+      "version": "3.10",
+      "priority": "high",
+      "finding_id": "34730f67767b240ec94da530"
+    }
+  },
+  "candidates": [
+    {
+      "id": "plan-01",
+      "changes": [
+        {
+          "package": "certifi",
+          "from": "2026.5.20",
+          "to": "2026.11.20",
+          "kind": [
+            "dependency"
+          ],
+          "addresses": [
+            "certifi/CVE-2026-144304"
+          ],
+          "cached": true
+        }
+      ],
+      "type": "single",
+      "projection": {
+        "resolved": [
+          "certifi/CVE-2026-144304"
+        ],
+        "remaining": [
+          "idna/CVE-2026-45409"
+        ],
+        "introduced": [],
+        "unevaluated_packages": []
+      },
+      "status": "unverified",
+      "reasons": [
+        "docker_unavailable"
+      ]
+    },
+    {
+      "id": "plan-02",
+      "changes": [
+        {
+          "package": "idna",
+          "from": "3.10",
+          "to": "3.22",
+          "kind": [
+            "dependency"
+          ],
+          "addresses": [
+            "idna/CVE-2026-45409"
+          ],
+          "cached": true
+        }
+      ],
+      "type": "single",
+      "projection": {
+        "resolved": [
+          "idna/CVE-2026-45409"
+        ],
+        "remaining": [
+          "certifi/CVE-2026-144304"
+        ],
+        "introduced": [],
+        "unevaluated_packages": []
+      },
+      "status": "unverified",
+      "reasons": [
+        "docker_unavailable"
+      ]
+    },
+    {
+      "id": "plan-03",
+      "changes": [
+        {
+          "package": "certifi",
+          "from": "2026.5.20",
+          "to": "2026.11.20",
+          "kind": [
+            "dependency"
+          ],
+          "addresses": [
+            "certifi/CVE-2026-144304"
+          ],
+          "cached": true
+        },
+        {
+          "package": "idna",
+          "from": "3.10",
+          "to": "3.22",
+          "kind": [
+            "dependency"
+          ],
+          "addresses": [
+            "idna/CVE-2026-45409"
+          ],
+          "cached": true
+        }
+      ],
+      "type": "combined",
+      "projection": {
+        "resolved": [
+          "certifi/CVE-2026-144304",
+          "idna/CVE-2026-45409"
+        ],
+        "remaining": [],
+        "introduced": [],
+        "unevaluated_packages": []
+      },
+      "status": "unverified",
+      "reasons": [
+        "docker_unavailable"
+      ]
+    }
+  ],
+  "missing_baseline_wheels": [],
+  "no_upgrade_available": [],
+  "manual_review": [
+    {
+      "finding_id": "34730f67767b240ec94da530",
+      "status": "unverified",
+      "action": "Limit domain input length before conversion, including content supplied through staff tools. Confirm that the limit is applied on every entry path.",
+      "condition": "Input size and any validation before domain conversion require review.",
+      "reference": "https://github.com/kjd/idna/security/advisories/GHSA-65pc-fj4g-8rjx"
+    }
+  ],
+  "search": {
+    "max_candidates": 16,
+    "excluded_targets": [],
+    "omitted_combinations": 0,
+    "policy": "Up to five targets and two stable versions each. Projections change only listed pins."
+  },
+  "kind": "verification",
+  "source_scan_id": "823a34de7ade43999bdd23b5ff7d6adf",
+  "source_fingerprint": "4769e57c92d7f08d1a6f4e3ada73b1d3805c7d064a64e538bb59b8196594e62f",
+  "manifest_fingerprint": "bdbbecc7511a387d172184bb5a0bf463c3779a668dfd39b141af9100afce0cc1",
+  "catalog": {
+    "source": "OSV PyPI",
+    "schema": 1,
+    "source_sha256": "cb16b58c1ea89587bc2d6288c72ff77547e91506b9eb29deb786f5a11d10d422",
+    "latest_record_modified": "2026-12-19T08:30:03.453603951Z",
+    "records": 26695,
+    "entries": 31898,
+    "withdrawn_skipped": 648,
+    "packages": 13893,
+    "feeds": [],
+    "revision": "7a12332fc4c6ebc36a7d9d9edade67e7713b68f25e05a01af3eafad7a65c967a",
+    "built_utc": "2026-12-19T08:59:44.303461+00:00"
+  },
+  "context_at_submission": {
+    "a94050491f0a0fe9e067e76d": {},
+    "34730f67767b240ec94da530": {
+      "exposure": "staff",
+      "input_control": "external"
+    }
+  },
+  "tree_before": "54db834c703d6affcb86b65e7cd29a14b796a742a8711fb706b654e6a11eb6e8",
+  "files_in_copy": 3,
+  "input_type": "folder",
+  "baseline": {
+    "id": "baseline",
+    "status": "unverified",
+    "reasons": [
+      "docker_unavailable"
+    ]
+  },
+  "blockers": [
+    "docker_unavailable"
+  ],
+  "recommendation": null,
+  "optimizer": "none",
+  "verification_scope": "Linux CPython 3.12 environment overrides on fresh project copies. A verified plan covers only the tests run and the supplied advisory snapshot.",
+  "sandbox": {
+    "available": false,
+    "image": "python:3.12-slim",
+    "reason": "docker_unavailable"
+  },
+  "tree_after": "54db834c703d6affcb86b65e7cd29a14b796a742a8711fb706b654e6a11eb6e8",
+  "original_unchanged": true,
+  "summary": {
+    "kind": "verification",
+    "source_scan_id": "823a34de7ade43999bdd23b5ff7d6adf",
+    "decision": "unverified",
+    "candidates": 3,
+    "tested": 0,
+    "eligible": 0,
+    "rejected": 0,
+    "original_unchanged": true
+  },
+  "demo_timing": {
+    "first_scan_ms": 459,
+    "elapsed_ms": 565
+  }
+}

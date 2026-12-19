@@ -1,0 +1,13 @@
+{
+  "source": "OSV PyPI",
+  "schema": 1,
+  "source_sha256": "cb16b58c1ea89587bc2d6288c72ff77547e91506b9eb29deb786f5a11d10d422",
+  "latest_record_modified": "2026-12-19T08:30:03.453603951Z",
+  "records": 26695,
+  "entries": 31898,
+  "withdrawn_skipped": 648,
+  "packages": 13893,
+  "feeds": [],
+  "revision": "7a12332fc4c6ebc36a7d9d9edade67e7713b68f25e05a01af3eafad7a65c967a",
+  "built_utc": "2026-12-19T08:59:44.303461+00:00"
+}
