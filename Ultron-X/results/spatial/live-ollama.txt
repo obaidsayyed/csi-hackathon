@@ -1,0 +1,7 @@
+Advisory records 26695 mappings 44 Sandbox limits { cpu: 1, memory: 1024, timeout: 165 }
+Sandbox check false docker_unavailable
+Studio preload { model: 'qwen2.5:3b', loaded: true, reason: null }
+Reply ollama qwen2.5:3b null idna 3.10 matches CVE-2026-45409. Ultron X assigned medium review priority. The highest recognised advisory severity is medium. Access restrictions alone do not establish who creates the content. KEV not listed   /   EPSS 0.441% (percentile 39.92)   /   Global 30-day estimate as of 2026-12-19. A static call path reaches a reviewed API. Runtime conditions remain unverified. The path starts at 05-context/app.py:11 and reaches idna.encode at 05-context/formatting.py:5. Input size and any validation before domain conversion require review. Review the advisory conditions alongside the evidence from this application. Static reachability cannot establish exploitability. A tested alternative does not change the original project.
+Studio displayed the exact local assistant text.
+Mobile dock, overflow menu and three-package inventory confirmed.
+No page errors or external HTTP requests.

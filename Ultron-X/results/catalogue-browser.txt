@@ -1,0 +1,27 @@
+Health ready ready 26695 44
+Full catalogue via browser file upload 71 { reachable: 1, no_path_found: 0, unknown: 70 } {
+  reachable: 1,
+  no_path_found: 0,
+  package_used: 62,
+  imported_only: 0,
+  no_usage_observed: 8,
+  unknown: 0
+}
+Brotli decompression
+
+A path calls this package. The affected operation has not been established.
+
+Package calls and imports
+
+Call · brotli.compress
+product-catalogue/catalogue/compression.py:8
+
+Import · brotli
+product-catalogue/catalogue/compression.py:5
+
+What to check · Review decoded response sizes and the origin of compressed input. Compression alone does not call the decoder.
+
+Direct call rule · brotli.decompress or brotli.Decompressor.process
+
+Advisory data · CWE-252
+Evidence filters, package details and source positions checked. No external page requests or script errors.

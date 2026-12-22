@@ -1,0 +1,62 @@
+/* Console primitives. Use surface for panels, sub for inset content.
+   Semantic hues are marks only. Text always uses foreground or muted. */
+:root {
+  --bg: #fbfbfd;
+  --surface: #fff;
+  --sub: #f5f5f7;
+  --line: rgba(0, 0, 0, 0.08);
+  --fg: #1d1d1f;
+  --secondary: #6e6e73;
+  --tertiary: #86868b;
+  --muted: #606067;
+  --blue: #0071e3;
+  --link: #0066ca;
+  --on-blue: white;
+  --border: #c8c8ce;
+  --red: #ff3b30;
+  --orange: #ff9f0a;
+  --gray: #8e8e93;
+  --green: #30d158;
+  --fail: #ff453a;
+  --elevation: 0 1px 2px #00000009, 0 8px 24px #0000000b;
+  --control: 12px;
+  --panel: 24px;
+  --unit: 8px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --mono: 'SF Mono', 'JetBrains Mono', monospace;
+  --display: clamp(56px, 5.45vw, 86px);
+  --title: clamp(40px, 4vw, 48px);
+  --heading: clamp(28px, 2.5vw, 32px);
+  --small-title: clamp(20px, 1.8vw, 22px);
+  --caption: 13px;
+  color-scheme: light;
+  font:
+    400 17px/1.47 'SF Pro Display',
+    'SF Pro Text',
+    -apple-system,
+    BlinkMacSystemFont,
+    Inter,
+    system-ui,
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.014em;
+  color: var(--fg);
+  background: var(--bg);
+  scroll-padding-top: 76px;
+}
+/* System preference is observed in Layout. Keep manual override across sessions. */
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #000;
+  --surface: #1c1c1e;
+  --sub: #2c2c2e;
+  --line: rgba(255, 255, 255, 0.1);
+  --fg: #f5f5f7;
+  --secondary: #a1a1a6;
+  --tertiary: #98989f;
+  --muted: #b8b8bf;
+  --blue: #2997ff;
+  --link: #60b2ff;
+  --on-blue: #06172a;
+  --border: #525256;
+}

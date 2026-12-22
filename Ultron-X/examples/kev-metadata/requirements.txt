@@ -1,0 +1,2 @@
+# Static scan only. Do not install.
+Pillow==9.5.0

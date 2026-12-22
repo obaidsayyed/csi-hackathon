@@ -1,0 +1,195 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-19T20:17:48.759536+00:00",
+    "component": {
+      "type": "application",
+      "name": "Ultron X project d8cb3dfdeed849d5aaee1e58ef88dfc9",
+      "bom-ref": "original",
+      "version": "bdbbecc7511a387d"
+    },
+    "properties": [
+      {
+        "name": "r5:feeds",
+        "value": "[{\"type\": \"kev\", \"sha256\": \"995789d1d2691cf7b98643f2a1bf927ad3aeb4bc507d8ffbdd6b7907c1268bd1\", \"records\": 1861, \"published\": \"2026-12-18T19:46:51.5617Z\", \"version\": \"2026.12.18\"}, {\"type\": \"epss\", \"sha256\": \"3601cd2e367391ef13140862d4aedd6c5b7d39a1f99270f7ff4d6d130a00d920\", \"records\": 430779, \"model_version\": \"v2026.06.15\", \"published\": \"2026-12-19T12:00:20Z\"}]"
+      },
+      {
+        "name": "r5:scan_id",
+        "value": "d8cb3dfdeed849d5aaee1e58ef88dfc9"
+      },
+      {
+        "name": "r5:catalog_built_utc",
+        "value": "2026-12-19T08:59:44.303461+00:00"
+      },
+      {
+        "name": "r5:catalog_revision",
+        "value": "54a2e8d4c1ccf5e28432bc548382b5ddebeebe9f39ea29a11c3fd340a41caf77"
+      },
+      {
+        "name": "r5:inventory",
+        "value": "original project"
+      },
+      {
+        "name": "r5:unresolved",
+        "value": "0"
+      },
+      {
+        "name": "r5:missing_edges",
+        "value": "0"
+      },
+      {
+        "name": "r5:verification_id",
+        "value": "b062dfae4a13484994bb0ec985fd1b1d"
+      },
+      {
+        "name": "r5:limitations",
+        "value": "Static reachability cannot establish exploitability. A tested alternative does not change the original project."
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "certifi",
+      "bom-ref": "p0",
+      "properties": [
+        {
+          "name": "r5:directory",
+          "value": "."
+        },
+        {
+          "name": "r5:relationship",
+          "value": "declared"
+        },
+        {
+          "name": "r5:status",
+          "value": "matched"
+        }
+      ],
+      "version": "2026.5.20",
+      "purl": "pkg:pypi/certifi@2026.5.20"
+    },
+    {
+      "type": "library",
+      "name": "idna",
+      "bom-ref": "p1",
+      "properties": [
+        {
+          "name": "r5:directory",
+          "value": "."
+        },
+        {
+          "name": "r5:relationship",
+          "value": "declared"
+        },
+        {
+          "name": "r5:status",
+          "value": "matched"
+        }
+      ],
+      "version": "3.10",
+      "purl": "pkg:pypi/idna@3.10"
+    }
+  ],
+  "dependencies": [],
+  "vulnerabilities": [
+    {
+      "bom-ref": "v-a94050491f0a0fe9e067e76d",
+      "id": "CVE-2026-144304",
+      "source": {
+        "name": "OSV",
+        "url": "https://osv.dev/vulnerability/GHSA-6q48-6c7w-9gw2"
+      },
+      "affects": [
+        {
+          "ref": "p0"
+        }
+      ],
+      "analysis": {
+        "state": "in_triage",
+        "detail": "No reviewed function mapping covers this package, advisory and version. The highest recognised advisory severity is critical. Keep the baseline priority until coverage improves. KEV not listed   /   EPSS 0.350% (percentile 30.32)   /   Global 30-day estimate as of 2026-12-19. Review published fix versions 2026.10.18. Check compatibility before adopting one. Static reachability cannot establish exploitability. A tested alternative does not change the original project."
+      },
+      "recommendation": "Review published fix versions 2026.10.18. Check compatibility before adopting one.",
+      "properties": [
+        {
+          "name": "r5:threat",
+          "value": "{\"kev\": \"not_listed\", \"listed\": [], \"epss_cve\": \"CVE-2026-144304\", \"epss\": 0.0035, \"percentile\": 0.30319, \"epss_date\": \"2026-12-19\", \"kev_date\": \"2026-12-18\", \"current_at_scan\": true, \"scored_aliases\": 1, \"cve_count\": 1}"
+        },
+        {
+          "name": "r5:intelligence",
+          "value": "{\"CVE-2026-144304\": {\"percentile\": 0.30319, \"epss\": 0.0035}}"
+        },
+        {
+          "name": "r5:classification",
+          "value": "unknown"
+        },
+        {
+          "name": "r5:priority",
+          "value": "critical"
+        },
+        {
+          "name": "r5:finding_id",
+          "value": "a94050491f0a0fe9e067e76d"
+        },
+        {
+          "name": "r5:reason",
+          "value": "no_mapping"
+        },
+        {
+          "name": "r5:reported_context",
+          "value": "{}"
+        }
+      ]
+    },
+    {
+      "bom-ref": "v-34730f67767b240ec94da530",
+      "id": "CVE-2026-45409",
+      "source": {
+        "name": "OSV",
+        "url": "https://osv.dev/vulnerability/GHSA-65pc-fj4g-8rjx"
+      },
+      "affects": [
+        {
+          "ref": "p1"
+        }
+      ],
+      "analysis": {
+        "state": "in_triage",
+        "detail": "A static call path reaches a reviewed API. Runtime conditions remain unverified. The highest recognised advisory severity is medium. The application has a supported path to the mapped API. A possible input source flows to the relevant argument. Its owner is unverified. User reports outside content. A staff login does not change its origin. Call evidence at app.py:10. KEV not listed   /   EPSS 0.441% (percentile 39.92)   /   Global 30-day estimate as of 2026-12-19. Review published fix versions 3.15. Check compatibility before adopting one. Static reachability cannot establish exploitability. A tested alternative does not change the original project."
+      },
+      "recommendation": "Review published fix versions 3.15. Check compatibility before adopting one.",
+      "properties": [
+        {
+          "name": "r5:threat",
+          "value": "{\"kev\": \"not_listed\", \"listed\": [], \"epss_cve\": \"CVE-2026-45409\", \"epss\": 0.00441, \"percentile\": 0.39918, \"epss_date\": \"2026-12-19\", \"kev_date\": \"2026-12-18\", \"current_at_scan\": true, \"scored_aliases\": 1, \"cve_count\": 1}"
+        },
+        {
+          "name": "r5:intelligence",
+          "value": "{\"CVE-2026-45409\": {\"percentile\": 0.39918, \"epss\": 0.00441}}"
+        },
+        {
+          "name": "r5:classification",
+          "value": "reachable"
+        },
+        {
+          "name": "r5:priority",
+          "value": "high"
+        },
+        {
+          "name": "r5:finding_id",
+          "value": "34730f67767b240ec94da530"
+        },
+        {
+          "name": "r5:reason",
+          "value": "supported_path"
+        },
+        {
+          "name": "r5:reported_context",
+          "value": "{\"exposure\": \"staff\", \"input_control\": \"external\"}"
+        }
+      ]
+    }
+  ]
+}

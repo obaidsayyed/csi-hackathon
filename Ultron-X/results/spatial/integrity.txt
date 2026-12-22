@@ -1,0 +1,35 @@
+Supplied source hashes (SHA256)
+bc86480df0b5ae23b1a65304443d43cd35a7c17ebfbc7d995ed2cbca6bc523d7 Ultron-X-Reachability.zip
+585d31f90d0507d24dcd8f07b060111a41373d7e7dc785ee4ed3409a06c36716 R5-Spatial (1).zip
+6f0db8ca6e4c2455a6fd1ebcfd0960aff2ebb447425bdea2cce1a00ba4bebf44 Ultron-X-Spatial-Handoff.md
+Protected files
+159 unchanged backend and launcher files
+Changes compared with the supplied backend and launchers
+Ultron-X/backend/docs/API.md
+Ultron-X/backend/r5/api.py
+Ultron-X/backend/r5/remediation/docker.py
+Ultron-X/backend/r5/web.py
+advisories.sqlite3 quick_check OK, SHA256 0c63699c10cc34614a52fc67aaa7a8ace0e75460615f0a6460804cb3a98d1bc2
+evidence.sqlite3 quick_check OK, SHA256 1f3e12415ba01ffda2a85116b176eba5abd64308afe4da4196ae3b208f85eca8
+Eight original sample ZIP files passed CRC checks
+No prototype provider, VITE_R5_API, sample.json, test_auth, Apply route or legacy tests referenced from frontend/src
+Compiled bundles contain the live API prefix and pass the retired marker scan
+b45bdb1e0f69972f2768a2b1e0fe7468cb2c072e62b97ca1f58e28f010a31bd3 Ultron-X/frontend/dist/index.html
+c756b79b0370256308985e68890adc7b22b69661b27c33c504c49e573f8fb724 Ultron-X/frontend/dist/ui-assets/Fbo-rUN_i3Hm.js
+1ebbd032f988cc836fb161f9c8fb72ca68c6b5f8f7b9b657fb00747383ded56c Ultron-X/frontend/dist/ui-assets/Fixes-9ipscdlD.js
+e7ed6f5a578231ac5d5280e286f6d515da80ef33c69dcc6e0da5934afdc88d08 Ultron-X/frontend/dist/ui-assets/Reports-PAazoF9z.js
+28b04d01b00976b0039083bd5dd299055b2669232db4e8d8efb501a934a0fc92 Ultron-X/frontend/dist/ui-assets/Studio-DbLyYa8x.js
+b12119db28d55d054a01c59ad364709c19d903f88316d919c1f672d9cfadd9fe Ultron-X/frontend/dist/ui-assets/World-CPCEPc9B.js
+d30ddd037976c9786e76f76144858b0a1f9953b46f8e6f3656286934d35f316c Ultron-X/frontend/dist/ui-assets/WorldApp-CFezQDNm.css
+30ba00766ed8098a0bdf2ac91a31a49dbe894529015d7c9b730e6cfb5230b612 Ultron-X/frontend/dist/ui-assets/WorldApp-DD1H57A1.js
+306d08d1b66396205016bce03c52f39061e186548bc736f21a64f8a41c1480ad Ultron-X/frontend/dist/ui-assets/index-CDDuT_Sg.css
+4bebdb6525bf4c39d592502f5d5e842ba60e2ae18e35a109c45cf5fd30e046b1 Ultron-X/frontend/dist/ui-assets/index-iZXpazXJ.js
+7607354f1c7c3affaa83d5efbc70b35528d5f4a9d2976f5537c21a5ffc9caa90 Ultron-X/frontend/dist/ui-assets/inter-latin-wght-normal-B-_oQOMI.woff2
+f40b10dae94db0c4f14138dd0254ff9765e2bbb38cb40491c51f6d537176dbce Ultron-X/frontend/dist/ui-assets/islands-DLdFvCRo.js
+18be452724bfdc236c074ca94a249a7f41a86752c7d04ab258ce9ed5651f6a7e Ultron-X/frontend/dist/ui-assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2
+d06905413a25fb5037a5999ab1be3530025e5c2a6fc9a9ab83a87fd787778883 Ultron-X/frontend/dist/ui-assets/jszip.min-PHFlAKtv.js
+5639ed14ba3e96401f71dcf399e6e64bbcfa4110250d61ba6a9fcb969c9cc74f Ultron-X/frontend/dist/ui-assets/press-start-2p-latin-400-normal-KLytu4cr.woff
+afec86997fdaf54af1f59358fa2c1e2a0f1d04146edad18e5cd141d0384a7548 Ultron-X/frontend/dist/ui-assets/press-start-2p-latin-400-normal-_wFEWmAB.woff2
+518c07e67e8aac50545df096fcf7068e622e340dfe0081a16054c6c57f49f313 Ultron-X/frontend/dist/ui-assets/three.module-cIIC2WOD.js
+4bf46256dbaa7b6531febc80268b117fb6f71a56ccd9f859de9211b06fd5337c Ultron-X/frontend/dist/ui-assets/vt323-latin-400-normal-Dqn9ZSPj.woff
+8ddbebcc1048154132e1d78eb9b1f7850bca1b7d857035ccf1cb4318ebc615b6 Ultron-X/frontend/dist/ui-assets/vt323-latin-400-normal-wDgJuOC9.woff2

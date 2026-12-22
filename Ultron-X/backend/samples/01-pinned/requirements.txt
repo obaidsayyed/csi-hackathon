@@ -1,0 +1,2 @@
+# Metadata fixture only. Do not install this file.
+requests==2.31.0

@@ -1,0 +1,28 @@
+{
+  "source": "OSV PyPI",
+  "schema": 1,
+  "source_sha256": "cb16b58c1ea89587bc2d6288c72ff77547e91506b9eb29deb786f5a11d10d422",
+  "latest_record_modified": "2026-12-19T08:30:03.453603951Z",
+  "records": 26695,
+  "entries": 31898,
+  "withdrawn_skipped": 648,
+  "packages": 13893,
+  "feeds": [
+    {
+      "type": "kev",
+      "sha256": "995789d1d2691cf7b98643f2a1bf927ad3aeb4bc507d8ffbdd6b7907c1268bd1",
+      "records": 1861,
+      "published": "2026-12-18T19:46:51.5617Z",
+      "version": "2026.12.18"
+    },
+    {
+      "type": "epss",
+      "sha256": "3601cd2e367391ef13140862d4aedd6c5b7d39a1f99270f7ff4d6d130a00d920",
+      "records": 430779,
+      "model_version": "v2026.06.15",
+      "published": "2026-12-19T12:00:20Z"
+    }
+  ],
+  "built_utc": "2026-12-19T08:59:44.303461+00:00",
+  "revision": "54a2e8d4c1ccf5e28432bc548382b5ddebeebe9f39ea29a11c3fd340a41caf77"
+}

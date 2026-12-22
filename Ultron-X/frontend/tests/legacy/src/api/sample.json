@@ -1,0 +1,177 @@
+{
+  "project": {
+    "id": "demo",
+    "name": "python_app",
+    "files": 12,
+    "scanDate": "2026-12-12T10:30:00Z",
+    "osvDbDate": "2026-12"
+  },
+  "context": { "upload": "Customers", "origin": "Customers" },
+  "settings": {
+    "offline": true,
+    "updates": false,
+    "db": "2026-12",
+    "docker": true,
+    "packages": true,
+    "tests": true,
+    "cpu": 2,
+    "memory": 2048,
+    "timeout": 60,
+    "command": "pytest -q",
+    "ast": true,
+    "semgrep": true,
+    "networkx": true,
+    "depth": 8,
+    "rules": "request.files\nrequest.json\nrequest.args",
+    "ai": false,
+    "model": "llama3.2:3b",
+    "preset": "Balanced"
+  },
+  "findings": [
+    [
+      1,
+      "PIP-MISMATCH",
+      "urllib3",
+      "High",
+      75,
+      null,
+      "The installed version differs from the lock file.",
+      "requirements.txt",
+      6,
+      [],
+      "Package resolver",
+      [
+        "Pinned version 1.26.19 differs from the cached installation.",
+        "Local consistency error, excluded from advisory totals."
+      ]
+    ],
+    [
+      2,
+      "PYSEC-2020-96",
+      "pyyaml",
+      "Critical",
+      95,
+      "reachable",
+      "An uploaded document reaches the affected YAML loader.",
+      "app/uploads.py",
+      27,
+      ["upload_file", "parse_document", "yaml.load"],
+      "request.files",
+      [
+        "The upload route forwards file contents to the parser.",
+        "AST edges connect the parser to yaml.load."
+      ]
+    ],
+    [
+      3,
+      "CVE-2023-43804",
+      "urllib3",
+      "High",
+      71,
+      "no_path_found",
+      "Requests introduces this dependency. No matching redirect path was observed.",
+      "app/client.py",
+      14,
+      ["fetch_record", "requests.get"],
+      "Internal service URL",
+      ["Transitive dependency via requests.", "The observed request disables redirects."]
+    ],
+    [
+      4,
+      "CVE-2023-32681",
+      "requests",
+      "High",
+      54,
+      "unknown",
+      "No verified mapping to the affected function is available.",
+      "app/proxy.py",
+      8,
+      [],
+      "Proxy configuration",
+      ["Package version matched the advisory.", "Function mapping is missing. The alert remains open."]
+    ],
+    [
+      5,
+      "CVE-2024-35195",
+      "requests",
+      "Medium",
+      35,
+      "no_path_found",
+      "No path to a session with disabled certificate verification was found.",
+      "app/client.py",
+      22,
+      ["refresh", "requests.Session"],
+      "Scheduled task",
+      [
+        "No supported path from an external input was found.",
+        "The static scan cannot exclude dynamic dispatch."
+      ]
+    ]
+  ],
+  "candidates": [
+    {
+      "id": 1,
+      "label": "urllib3",
+      "changes": ["urllib3==1.26.19"],
+      "status": "passed",
+      "failingTests": [],
+      "resolvedFindingIds": [1, 3]
+    },
+    {
+      "id": 2,
+      "label": "pyyaml",
+      "changes": ["pyyaml==6.0.2"],
+      "status": "passed",
+      "failingTests": [],
+      "resolvedFindingIds": [2]
+    },
+    {
+      "id": 3,
+      "label": "requests",
+      "changes": ["requests==2.32.3"],
+      "status": "failed",
+      "failingTests": ["test_auth"],
+      "resolvedFindingIds": [4, 5]
+    }
+  ],
+  "packages": [
+    ["requests", "2.28.2", "Apache-2.0"],
+    ["pyyaml", "5.3", "MIT"],
+    ["fastapi", "0.115.5", "MIT"],
+    ["uvicorn", "0.32.1", "BSD-3-Clause"],
+    ["pytest", "8.3.4", "MIT"],
+    ["httpx", "0.28.1", "BSD-3-Clause"],
+    ["python-multipart", "0.0.20", "Apache-2.0"],
+    ["sqlalchemy", "2.0.36", "MIT"],
+    ["rich", "13.9.4", "MIT"],
+    ["jinja2", "3.1.5", "BSD-3-Clause"],
+    ["python-dotenv", "1.0.1", "BSD-3-Clause"],
+    ["packaging", "24.2", "Apache-2.0", "pytest"],
+    ["urllib3", "1.26.15", "MIT", "requests"],
+    ["charset-normalizer", "3.4.0", "MIT", "requests"],
+    ["idna", "3.10", "BSD-3-Clause", "requests"],
+    ["certifi", "2024.12.14", "MPL-2.0", "requests"],
+    ["starlette", "0.41.3", "BSD-3-Clause", "fastapi"],
+    ["pydantic", "2.10.3", "MIT", "fastapi"],
+    ["typing-extensions", "4.12.2", "PSF-2.0", "fastapi"],
+    ["annotated-types", "0.7.0", "MIT", "pydantic"],
+    ["pydantic-core", "2.27.1", "MIT", "pydantic"],
+    ["anyio", "4.7.0", "MIT", "starlette"],
+    ["sniffio", "1.3.1", "MIT", "anyio"],
+    ["click", "8.1.7", "BSD-3-Clause", "uvicorn"],
+    ["h11", "0.14.0", "MIT", "uvicorn"],
+    ["pluggy", "1.5.0", "MIT", "pytest"],
+    ["iniconfig", "2.0.0", "MIT", "pytest"],
+    ["httpcore", "1.0.7", "BSD-3-Clause", "httpx"],
+    ["greenlet", "3.1.1", "MIT", "sqlalchemy"],
+    ["markdown-it-py", "3.0.0", "MIT", "rich"],
+    ["mdurl", "0.1.2", "MIT", "markdown-it-py"],
+    ["pygments", "2.18.0", "BSD-2-Clause", "rich"],
+    ["markupsafe", "3.0.2", "BSD-3-Clause", "jinja2"],
+    ["ruff", "0.8.3", "MIT"],
+    ["coverage", "7.6.9", "Apache-2.0"],
+    ["pytest-cov", "6.0.0", "MIT"],
+    ["attrs", "24.2.0", "MIT"],
+    ["pillow", "11.0.0", "HPND"]
+  ]
+}

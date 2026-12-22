@@ -1,0 +1,73 @@
+{
+  "scope": "Static analysis only. Two small project directories. No HTTP, Docker or AI.",
+  "median_ms": {
+    "cold": 150.58,
+    "repeat": 2.96,
+    "edit_one_scope": 160.21
+  },
+  "runs": [
+    {
+      "case": "cold",
+      "preview_ms": 5.71,
+      "complete_ms": 205.8,
+      "cached_scopes": 0,
+      "reachable": 2
+    },
+    {
+      "case": "repeat",
+      "preview_ms": 7.42,
+      "complete_ms": 8.0,
+      "cached_scopes": 2,
+      "reachable": 2
+    },
+    {
+      "case": "edit_one_scope",
+      "preview_ms": 1.17,
+      "complete_ms": 264.42,
+      "cached_scopes": 1,
+      "reachable": 1
+    },
+    {
+      "case": "cold",
+      "preview_ms": 3.58,
+      "complete_ms": 136.33,
+      "cached_scopes": 0,
+      "reachable": 2
+    },
+    {
+      "case": "repeat",
+      "preview_ms": 2.45,
+      "complete_ms": 2.96,
+      "cached_scopes": 2,
+      "reachable": 2
+    },
+    {
+      "case": "edit_one_scope",
+      "preview_ms": 1.26,
+      "complete_ms": 143.87,
+      "cached_scopes": 1,
+      "reachable": 1
+    },
+    {
+      "case": "cold",
+      "preview_ms": 3.05,
+      "complete_ms": 150.58,
+      "cached_scopes": 0,
+      "reachable": 2
+    },
+    {
+      "case": "repeat",
+      "preview_ms": 2.04,
+      "complete_ms": 2.61,
+      "cached_scopes": 2,
+      "reachable": 2
+    },
+    {
+      "case": "edit_one_scope",
+      "preview_ms": 1.37,
+      "complete_ms": 160.21,
+      "cached_scopes": 1,
+      "reachable": 1
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+import { test, expect, type Page } from '@playwright/test'
+import JSZip from 'jszip'
+const btn = (p: Page, name: string) => p.getByRole('button', { name, exact: true }).first()
+test.beforeEach(({ page: p }) => {
+  p.on('pageerror', (e) => {
+    throw e
+  })
+  p.on('console', (m) => {
+    if (m.type() === 'error') throw Error(m.text())
+  })
+  p.setDefaultTimeout(10000)
+})
+test('console default, keyboard sheet, live deployment ranking and scan', async ({ page: p }) => {
+  await p.goto('/')
+  await expect(p).toHaveURL(/dashboard$/)
+  await expect(p.getByRole('heading', { level: 1 })).toContainText('Know which')
+  await expect(p.locator('.gauge')).toHaveText('45')
+  const rows = p.locator('tbody tr')
+  await expect(rows).toHaveCount(5)
+  await rows.first().focus()
+  await p.keyboard.press('ArrowDown')
+  await expect(rows.nth(1)).toBeFocused()
+  await p.keyboard.press('ArrowUp')
+  await p.keyboard.press('Enter')
+  await expect(p.getByRole('dialog')).toContainText('core/documents.py:41')
+  await p.keyboard.press('Escape')
+  await p.getByRole('button', { name: 'Staff' }).first().click()
+  await p.getByRole('button', { name: 'Staff' }).last().click()
+  await expect(rows.last()).toContainText('PYSEC')
+  await expect(rows.last().locator('td').nth(5)).toHaveText('24')
+  await expect(p.locator('.gauge')).toHaveText('57')
+  await p.locator('.verdicts button').nth(1).click()
+  await expect(rows).toHaveCount(2)
+  await p.locator('select').first().selectOption('')
+  await expect(rows).toHaveCount(5)
+  await p
+    .locator('input[accept=".zip"]')
+    .setInputFiles({ name: 'sample.zip', mimeType: 'application/zip', buffer: Buffer.from('demo') })
+  await expect(p.locator('.scan-result')).toContainText('Scan complete')
+  await expect(p.locator('.history')).toContainText('sample')
+})
+test('regression, verification, apply gating and confirmation', async ({ page: p }) => {
+  await p.goto('/fixes')
+  const apply = btn(p, 'Apply tested fix')
+  await expect(apply).toBeEnabled()
+  await expect(p.locator('.recommend')).toContainText('3 findings resolved')
+  await p.locator('.candidate-main').last().click()
+  await expect(apply).toBeDisabled()
+  await expect(p.locator('.regression')).toContainText('test_auth')
+  await btn(p, 'Run sandbox test').click()
+  await expect(p.locator('pre')).toContainText('Removed disposable copy')
+  await btn(p, 'Select recommendation').click()
+  await expect(apply).toBeEnabled()
+  await apply.click()
+  await btn(p, 'Confirm apply').click()
+  await expect(p.getByText(/Applied ·/).first()).toBeVisible()
+  await expect(apply).toBeDisabled()
+})
+test('reports, previews, archive and shortcuts', async ({ page: p }) => {
+  await p.goto('/reports')
+  const file = async (label: string) => {
+    const next = p.waitForEvent('download', { timeout: 12000 })
+    await btn(p, label).click()
+    const saved = await next
+    expect(await saved.failure()).toBeNull()
+    return saved
+  }
+  for (const label of [
+    'Download summary PDF',
+    'Export SARIF',
+    'Download SBOM',
+    'Export JSON',
+    'Download VEX report',
+  ])
+    await file(label)
+  const archive = await file('Download all (ZIP)')
+  const data = await import('node:fs/promises')
+  expect(
+    Object.keys((await JSZip.loadAsync(await data.readFile(await archive.path()))).files),
+  ).toHaveLength(5)
+  await p.getByRole('tab', { name: 'SBOM components' }).click()
+  await p.getByRole('searchbox').fill('pyyaml')
+  await expect(p.locator('tbody tr')).toHaveCount(1)
+  await p.getByRole('tab', { name: 'Dependency tree' }).click()
+  await expect(p.locator('.preview')).toContainText('urllib3@1.26.15')
+  await p.goto('/dashboard')
+  await file('Export SARIF')
+  await file('Export JSON')
+  await p.goto('/fixes')
+  await file('Download summary PDF')
+})
+test('theme, Ctrl+K, page changes, benchmark and prerequisites', async ({ page: p }) => {
+  await p.goto('/dashboard')
+  await btn(p, 'Appearance').click()
+  await btn(p, 'Dark').click()
+  await expect(p.locator('html')).toHaveAttribute('data-theme', 'dark')
+  await p.keyboard.press('Control+k')
+  await p.locator('[cmdk-input]').fill('PYSEC')
+  await p.keyboard.press('Enter')
+  await expect(p.getByRole('dialog')).toContainText('yaml.load')
+  await p.keyboard.press('Escape')
+  await p.getByRole('link', { name: 'Settings' }).click()
+  await p.locator('input[accept=".json"]').setInputFiles({
+    name: 'osv.json',
+    mimeType: 'application/json',
+    buffer: Buffer.from('{"date":"2026-11"}'),
+  })
+  await expect(p.locator('header')).toContainText('NOV 2026')
+  await btn(p, 'Run benchmark').click()
+  await expect(p.locator('#performance .passed')).toHaveCount(2)
+  await p.getByRole('switch', { name: 'Tests available' }).click()
+  await p.keyboard.press('Control+k')
+  await p.locator('[cmdk-input]').fill('Fixes')
+  await p.keyboard.press('Enter')
+  await expect(btn(p, 'Apply tested fix')).toBeDisabled()
+  await expect(p.locator('#comparison')).toContainText('Tests missing')
+})
+test('phone, reduced motion and round trip to World', async ({ page: p }) => {
+  await p.setViewportSize({ width: 390, height: 844 })
+  await p.emulateMedia({ reducedMotion: 'reduce' })
+  await p.goto('/')
+  await expect(p.locator('h1')).toContainText('Know which')
+  await expect(p.locator('body')).toHaveJSProperty('scrollWidth', 390)
+  await btn(p, 'Menu').click()
+  await p.getByRole('link', { name: 'Reports' }).click()
+  await expect(p.locator('h1')).toContainText('Evidence')
+  await btn(p, 'Switch to World').click()
+  await expect(btn(p, 'Preview & ZIP')).toBeVisible()
+  await btn(p, 'Console').click()
+  await expect(p.locator('h1')).toContainText('Evidence')
+  await expect(p.locator('body')).toHaveJSProperty('scrollWidth', 390)
+})

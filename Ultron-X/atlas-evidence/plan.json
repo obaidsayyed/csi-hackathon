@@ -1,0 +1,1081 @@
+{
+  "source_scope": ".",
+  "catalog_revision": "54a2e8d4c1ccf5e28432bc548382b5ddebeebe9f39ea29a11c3fd340a41caf77",
+  "baseline_pins": {
+    "brotli": "1.1.0",
+    "brotlicffi": "1.1.0.0",
+    "certifi": "2026.5.20",
+    "cffi": "2.0.0",
+    "idna": "3.6",
+    "markupsafe": "3.0.3",
+    "orjson": "3.13.0",
+    "pycparser": "3.0",
+    "werkzeug": "3.1.3"
+  },
+  "priorities": {
+    "brotli/CVE-2025-6176": {
+      "package": "brotli",
+      "advisory_id": "CVE-2025-6176",
+      "version": "1.1.0",
+      "priority": "high",
+      "finding_id": "0274b64eb8ffb9bb68e27010"
+    },
+    "brotli/CVE-2026-111497": {
+      "package": "brotli",
+      "advisory_id": "CVE-2026-111497",
+      "version": "1.1.0",
+      "priority": "critical",
+      "finding_id": "df8675a687c345ecadf1e638"
+    },
+    "brotlicffi/CVE-2026-111497": {
+      "package": "brotlicffi",
+      "advisory_id": "CVE-2026-111497",
+      "version": "1.1.0.0",
+      "priority": "critical",
+      "finding_id": "0a451386f48302692fffa853"
+    },
+    "certifi/CVE-2026-144304": {
+      "package": "certifi",
+      "advisory_id": "CVE-2026-144304",
+      "version": "2026.5.20",
+      "priority": "critical",
+      "finding_id": "a94050491f0a0fe9e067e76d"
+    },
+    "idna/CVE-2024-3651": {
+      "package": "idna",
+      "advisory_id": "CVE-2024-3651",
+      "version": "3.6",
+      "priority": "high",
+      "finding_id": "d92c581dd71f02d5fb6e286f"
+    },
+    "idna/CVE-2026-45409": {
+      "package": "idna",
+      "advisory_id": "CVE-2026-45409",
+      "version": "3.6",
+      "priority": "medium",
+      "finding_id": "c0f49141ec3b021c3d770abd"
+    },
+    "orjson/CVE-2026-111182": {
+      "package": "orjson",
+      "advisory_id": "CVE-2026-111182",
+      "version": "3.13.0",
+      "priority": "review",
+      "finding_id": "67b1c0c8b966b4a599ebef8a"
+    },
+    "orjson/CVE-2026-111186": {
+      "package": "orjson",
+      "advisory_id": "CVE-2026-111186",
+      "version": "3.13.0",
+      "priority": "review",
+      "finding_id": "56b9c19aa29efe9074460131"
+    },
+    "orjson/CVE-2026-111189": {
+      "package": "orjson",
+      "advisory_id": "CVE-2026-111189",
+      "version": "3.13.0",
+      "priority": "review",
+      "finding_id": "9d1a57b7109e3aa64a5de748"
+    },
+    "orjson/CVE-2026-120506": {
+      "package": "orjson",
+      "advisory_id": "CVE-2026-120506",
+      "version": "3.13.0",
+      "priority": "review",
+      "finding_id": "c0ad31c993e463563d6eaaa1"
+    },
+    "werkzeug/CVE-2026-21860": {
+      "package": "werkzeug",
+      "advisory_id": "CVE-2026-21860",
+      "version": "3.1.3",
+      "priority": "medium",
+      "finding_id": "9f5e13d7bc4b1e04d6e40659"
+    },
+    "werkzeug/CVE-2025-66221": {
+      "package": "werkzeug",
+      "advisory_id": "CVE-2025-66221",
+      "version": "3.1.3",
+      "priority": "medium",
+      "finding_id": "16760c1f376928d770698bc4"
+    },
+    "werkzeug/CVE-2026-27199": {
+      "package": "werkzeug",
+      "advisory_id": "CVE-2026-27199",
+      "version": "3.1.3",
+      "priority": "medium",
+      "finding_id": "fc8af5792400cc6fb4eb105b"
+    },
+    "werkzeug/CVE-2026-102598": {
+      "package": "werkzeug",
+      "advisory_id": "CVE-2026-102598",
+      "version": "3.1.3",
+      "priority": "medium",
+      "finding_id": "55e5516711ac76cf92e323e9"
+    }
+  },
+  "candidates": [
+    {
+      "id": "plan-01",
+      "changes": [
+        {
+          "package": "brotli",
+          "from": "1.1.0",
+          "to": "1.2.1",
+          "kind": [
+            "dependency"
+          ],
+          "addresses": [
+            "brotli/CVE-2025-6176",
+            "brotli/CVE-2026-111497"
+          ],
+          "cached": true
+        }
+      ],
+      "type": "single",
+      "projection": {
+        "resolved": [
+          "brotli/CVE-2025-6176",
+          "brotli/CVE-2026-111497"
+        ],
+        "remaining": [
+          "brotlicffi/CVE-2026-111497",
+          "certifi/CVE-2026-144304",
+          "idna/CVE-2024-3651",
+          "idna/CVE-2026-45409",
+          "orjson/CVE-2026-111182",
+          "orjson/CVE-2026-111186",
+          "orjson/CVE-2026-111189",
+          "orjson/CVE-2026-120506",
+          "werkzeug/CVE-2025-66221",
+          "werkzeug/CVE-2026-102598",
+          "werkzeug/CVE-2026-21860",
+          "werkzeug/CVE-2026-27199"
+        ],
+        "introduced": [],
+        "unevaluated_packages": []
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "plan-02",
+      "changes": [
+        {
+          "package": "idna",
+          "from": "3.6",
+          "to": "3.22",
+          "kind": [
+            "dependency"
+          ],
+          "addresses": [
+            "idna/CVE-2024-3651",
+            "idna/CVE-2026-45409"
+          ],
+          "cached": true
+        }
+      ],
+      "type": "single",
+      "projection": {
+        "resolved": [
+          "idna/CVE-2024-3651",
+          "idna/CVE-2026-45409"
+        ],
+        "remaining": [
+          "brotli/CVE-2025-6176",
+          "brotli/CVE-2026-111497",
+          "brotlicffi/CVE-2026-111497",
+          "certifi/CVE-2026-144304",
+          "orjson/CVE-2026-111182",
+          "orjson/CVE-2026-111186",
+          "orjson/CVE-2026-111189",
+          "orjson/CVE-2026-120506",
+          "werkzeug/CVE-2025-66221",
+          "werkzeug/CVE-2026-102598",
+          "werkzeug/CVE-2026-21860",
+          "werkzeug/CVE-2026-27199"
+        ],
+        "introduced": [],
+        "unevaluated_packages": []
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "plan-03",
+      "changes": [
+        {
+          "package": "brotlicffi",
+          "from": "1.1.0.0",
+          "to": "1.2.1.0",
+          "kind": [
+            "dependency"
+          ],
+          "addresses": [
+            "brotlicffi/CVE-2026-111497"
+          ],
+          "cached": true
+        }
+      ],
+      "type": "single",
+      "projection": {
+        "resolved": [
+          "brotlicffi/CVE-2026-111497"
+        ],
+        "remaining": [
+          "brotli/CVE-2025-6176",
+          "brotli/CVE-2026-111497",
+          "certifi/CVE-2026-144304",
+          "idna/CVE-2024-3651",
+          "idna/CVE-2026-45409",
+          "orjson/CVE-2026-111182",
+          "orjson/CVE-2026-111186",
+          "orjson/CVE-2026-111189",
+          "orjson/CVE-2026-120506",
+          "werkzeug/CVE-2025-66221",
+          "werkzeug/CVE-2026-102598",
+          "werkzeug/CVE-2026-21860",
+          "werkzeug/CVE-2026-27199"
+        ],
+        "introduced": [],
+        "unevaluated_packages": []
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "plan-04",
+      "changes": [
+        {
+          "package": "certifi",
+          "from": "2026.5.20",
+          "to": "2026.11.20",
+          "kind": [
+            "dependency"
+          ],
+          "addresses": [
+            "certifi/CVE-2026-144304"
+          ],
+          "cached": true
+        }
+      ],
+      "type": "single",
+      "projection": {
+        "resolved": [
+          "certifi/CVE-2026-144304"
+        ],
+        "remaining": [
+          "brotli/CVE-2025-6176",
+          "brotli/CVE-2026-111497",
+          "brotlicffi/CVE-2026-111497",
+          "idna/CVE-2024-3651",
+          "idna/CVE-2026-45409",
+          "orjson/CVE-2026-111182",
+          "orjson/CVE-2026-111186",
+          "orjson/CVE-2026-111189",
+          "orjson/CVE-2026-120506",
+          "werkzeug/CVE-2025-66221",
+          "werkzeug/CVE-2026-102598",
+          "werkzeug/CVE-2026-21860",
+          "werkzeug/CVE-2026-27199"
+        ],
+        "introduced": [],
+        "unevaluated_packages": []
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "plan-05",
+      "changes": [
+        {
+          "package": "werkzeug",
+          "from": "3.1.3",
+          "to": "3.1.9",
+          "kind": [
+            "dependency"
+          ],
+          "addresses": [
+            "werkzeug/CVE-2025-66221",
+            "werkzeug/CVE-2026-102598",
+            "werkzeug/CVE-2026-21860",
+            "werkzeug/CVE-2026-27199"
+          ],
+          "cached": true
+        }
+      ],
+      "type": "single",
+      "projection": {
+        "resolved": [
+          "werkzeug/CVE-2025-66221",
+          "werkzeug/CVE-2026-102598",
+          "werkzeug/CVE-2026-21860",
+          "werkzeug/CVE-2026-27199"
+        ],
+        "remaining": [
+          "brotli/CVE-2025-6176",
+          "brotli/CVE-2026-111497",
+          "brotlicffi/CVE-2026-111497",
+          "certifi/CVE-2026-144304",
+          "idna/CVE-2024-3651",
+          "idna/CVE-2026-45409",
+          "orjson/CVE-2026-111182",
+          "orjson/CVE-2026-111186",
+          "orjson/CVE-2026-111189",
+          "orjson/CVE-2026-120506"
+        ],
+        "introduced": [],
+        "unevaluated_packages": []
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "plan-06",
+      "changes": [
+        {
+          "package": "brotli",
+          "from": "1.1.0",
+          "to": "1.2.1",
+          "kind": [
+            "dependency"
+          ],
+          "addresses": [
+            "brotli/CVE-2025-6176",
+            "brotli/CVE-2026-111497"
+          ],
+          "cached": true
+        },
+        {
+          "package": "idna",
+          "from": "3.6",
+          "to": "3.22",
+          "kind": [
+            "dependency"
+          ],
+          "addresses": [
+            "idna/CVE-2024-3651",
+            "idna/CVE-2026-45409"
+          ],
+          "cached": true
+        },
+        {
+          "package": "brotlicffi",
+          "from": "1.1.0.0",
+          "to": "1.2.1.0",
+          "kind": [
+            "dependency"
+          ],
+          "addresses": [
+            "brotlicffi/CVE-2026-111497"
+          ],
+          "cached": true
+        },
+        {
+          "package": "certifi",
+          "from": "2026.5.20",
+          "to": "2026.11.20",
+          "kind": [
+            "dependency"
+          ],
+          "addresses": [
+            "certifi/CVE-2026-144304"
+          ],
+          "cached": true
+        },
+        {
+          "package": "werkzeug",
+          "from": "3.1.3",
+          "to": "3.1.9",
+          "kind": [
+            "dependency"
+          ],
+          "addresses": [
+            "werkzeug/CVE-2025-66221",
+            "werkzeug/CVE-2026-102598",
+            "werkzeug/CVE-2026-21860",
+            "werkzeug/CVE-2026-27199"
+          ],
+          "cached": true
+        }
+      ],
+      "type": "combined",
+      "projection": {
+        "resolved": [
+          "brotli/CVE-2025-6176",
+          "brotli/CVE-2026-111497",
+          "brotlicffi/CVE-2026-111497",
+          "certifi/CVE-2026-144304",
+          "idna/CVE-2024-3651",
+          "idna/CVE-2026-45409",
+          "werkzeug/CVE-2025-66221",
+          "werkzeug/CVE-2026-102598",
+          "werkzeug/CVE-2026-21860",
+          "werkzeug/CVE-2026-27199"
+        ],
+        "remaining": [
+          "orjson/CVE-2026-111182",
+          "orjson/CVE-2026-111186",
+          "orjson/CVE-2026-111189",
+          "orjson/CVE-2026-120506"
+        ],
+        "introduced": [],
+        "unevaluated_packages": []
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "plan-07",
+      "changes": [
+        {
+          "package": "brotli",
+          "from": "1.1.0",
+          "to": "1.2.1",
+          "kind": [
+            "dependency"
+          ],
+          "addresses": [
+            "brotli/CVE-2025-6176",
+            "brotli/CVE-2026-111497"
+          ],
+          "cached": true
+        },
+        {
+          "package": "idna",
+          "from": "3.6",
+          "to": "3.22",
+          "kind": [
+            "dependency"
+          ],
+          "addresses": [
+            "idna/CVE-2024-3651",
+            "idna/CVE-2026-45409"
+          ],
+          "cached": true
+        }
+      ],
+      "type": "combined",
+      "projection": {
+        "resolved": [
+          "brotli/CVE-2025-6176",
+          "brotli/CVE-2026-111497",
+          "idna/CVE-2024-3651",
+          "idna/CVE-2026-45409"
+        ],
+        "remaining": [
+          "brotlicffi/CVE-2026-111497",
+          "certifi/CVE-2026-144304",
+          "orjson/CVE-2026-111182",
+          "orjson/CVE-2026-111186",
+          "orjson/CVE-2026-111189",
+          "orjson/CVE-2026-120506",
+          "werkzeug/CVE-2025-66221",
+          "werkzeug/CVE-2026-102598",
+          "werkzeug/CVE-2026-21860",
+          "werkzeug/CVE-2026-27199"
+        ],
+        "introduced": [],
+        "unevaluated_packages": []
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "plan-08",
+      "changes": [
+        {
+          "package": "brotli",
+          "from": "1.1.0",
+          "to": "1.2.1",
+          "kind": [
+            "dependency"
+          ],
+          "addresses": [
+            "brotli/CVE-2025-6176",
+            "brotli/CVE-2026-111497"
+          ],
+          "cached": true
+        },
+        {
+          "package": "brotlicffi",
+          "from": "1.1.0.0",
+          "to": "1.2.1.0",
+          "kind": [
+            "dependency"
+          ],
+          "addresses": [
+            "brotlicffi/CVE-2026-111497"
+          ],
+          "cached": true
+        }
+      ],
+      "type": "combined",
+      "projection": {
+        "resolved": [
+          "brotli/CVE-2025-6176",
+          "brotli/CVE-2026-111497",
+          "brotlicffi/CVE-2026-111497"
+        ],
+        "remaining": [
+          "certifi/CVE-2026-144304",
+          "idna/CVE-2024-3651",
+          "idna/CVE-2026-45409",
+          "orjson/CVE-2026-111182",
+          "orjson/CVE-2026-111186",
+          "orjson/CVE-2026-111189",
+          "orjson/CVE-2026-120506",
+          "werkzeug/CVE-2025-66221",
+          "werkzeug/CVE-2026-102598",
+          "werkzeug/CVE-2026-21860",
+          "werkzeug/CVE-2026-27199"
+        ],
+        "introduced": [],
+        "unevaluated_packages": []
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "plan-09",
+      "changes": [
+        {
+          "package": "brotli",
+          "from": "1.1.0",
+          "to": "1.2.1",
+          "kind": [
+            "dependency"
+          ],
+          "addresses": [
+            "brotli/CVE-2025-6176",
+            "brotli/CVE-2026-111497"
+          ],
+          "cached": true
+        },
+        {
+          "package": "certifi",
+          "from": "2026.5.20",
+          "to": "2026.11.20",
+          "kind": [
+            "dependency"
+          ],
+          "addresses": [
+            "certifi/CVE-2026-144304"
+          ],
+          "cached": true
+        }
+      ],
+      "type": "combined",
+      "projection": {
+        "resolved": [
+          "brotli/CVE-2025-6176",
+          "brotli/CVE-2026-111497",
+          "certifi/CVE-2026-144304"
+        ],
+        "remaining": [
+          "brotlicffi/CVE-2026-111497",
+          "idna/CVE-2024-3651",
+          "idna/CVE-2026-45409",
+          "orjson/CVE-2026-111182",
+          "orjson/CVE-2026-111186",
+          "orjson/CVE-2026-111189",
+          "orjson/CVE-2026-120506",
+          "werkzeug/CVE-2025-66221",
+          "werkzeug/CVE-2026-102598",
+          "werkzeug/CVE-2026-21860",
+          "werkzeug/CVE-2026-27199"
+        ],
+        "introduced": [],
+        "unevaluated_packages": []
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "plan-10",
+      "changes": [
+        {
+          "package": "brotli",
+          "from": "1.1.0",
+          "to": "1.2.1",
+          "kind": [
+            "dependency"
+          ],
+          "addresses": [
+            "brotli/CVE-2025-6176",
+            "brotli/CVE-2026-111497"
+          ],
+          "cached": true
+        },
+        {
+          "package": "werkzeug",
+          "from": "3.1.3",
+          "to": "3.1.9",
+          "kind": [
+            "dependency"
+          ],
+          "addresses": [
+            "werkzeug/CVE-2025-66221",
+            "werkzeug/CVE-2026-102598",
+            "werkzeug/CVE-2026-21860",
+            "werkzeug/CVE-2026-27199"
+          ],
+          "cached": true
+        }
+      ],
+      "type": "combined",
+      "projection": {
+        "resolved": [
+          "brotli/CVE-2025-6176",
+          "brotli/CVE-2026-111497",
+          "werkzeug/CVE-2025-66221",
+          "werkzeug/CVE-2026-102598",
+          "werkzeug/CVE-2026-21860",
+          "werkzeug/CVE-2026-27199"
+        ],
+        "remaining": [
+          "brotlicffi/CVE-2026-111497",
+          "certifi/CVE-2026-144304",
+          "idna/CVE-2024-3651",
+          "idna/CVE-2026-45409",
+          "orjson/CVE-2026-111182",
+          "orjson/CVE-2026-111186",
+          "orjson/CVE-2026-111189",
+          "orjson/CVE-2026-120506"
+        ],
+        "introduced": [],
+        "unevaluated_packages": []
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "plan-11",
+      "changes": [
+        {
+          "package": "idna",
+          "from": "3.6",
+          "to": "3.22",
+          "kind": [
+            "dependency"
+          ],
+          "addresses": [
+            "idna/CVE-2024-3651",
+            "idna/CVE-2026-45409"
+          ],
+          "cached": true
+        },
+        {
+          "package": "brotlicffi",
+          "from": "1.1.0.0",
+          "to": "1.2.1.0",
+          "kind": [
+            "dependency"
+          ],
+          "addresses": [
+            "brotlicffi/CVE-2026-111497"
+          ],
+          "cached": true
+        }
+      ],
+      "type": "combined",
+      "projection": {
+        "resolved": [
+          "brotlicffi/CVE-2026-111497",
+          "idna/CVE-2024-3651",
+          "idna/CVE-2026-45409"
+        ],
+        "remaining": [
+          "brotli/CVE-2025-6176",
+          "brotli/CVE-2026-111497",
+          "certifi/CVE-2026-144304",
+          "orjson/CVE-2026-111182",
+          "orjson/CVE-2026-111186",
+          "orjson/CVE-2026-111189",
+          "orjson/CVE-2026-120506",
+          "werkzeug/CVE-2025-66221",
+          "werkzeug/CVE-2026-102598",
+          "werkzeug/CVE-2026-21860",
+          "werkzeug/CVE-2026-27199"
+        ],
+        "introduced": [],
+        "unevaluated_packages": []
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "plan-12",
+      "changes": [
+        {
+          "package": "idna",
+          "from": "3.6",
+          "to": "3.22",
+          "kind": [
+            "dependency"
+          ],
+          "addresses": [
+            "idna/CVE-2024-3651",
+            "idna/CVE-2026-45409"
+          ],
+          "cached": true
+        },
+        {
+          "package": "certifi",
+          "from": "2026.5.20",
+          "to": "2026.11.20",
+          "kind": [
+            "dependency"
+          ],
+          "addresses": [
+            "certifi/CVE-2026-144304"
+          ],
+          "cached": true
+        }
+      ],
+      "type": "combined",
+      "projection": {
+        "resolved": [
+          "certifi/CVE-2026-144304",
+          "idna/CVE-2024-3651",
+          "idna/CVE-2026-45409"
+        ],
+        "remaining": [
+          "brotli/CVE-2025-6176",
+          "brotli/CVE-2026-111497",
+          "brotlicffi/CVE-2026-111497",
+          "orjson/CVE-2026-111182",
+          "orjson/CVE-2026-111186",
+          "orjson/CVE-2026-111189",
+          "orjson/CVE-2026-120506",
+          "werkzeug/CVE-2025-66221",
+          "werkzeug/CVE-2026-102598",
+          "werkzeug/CVE-2026-21860",
+          "werkzeug/CVE-2026-27199"
+        ],
+        "introduced": [],
+        "unevaluated_packages": []
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "plan-13",
+      "changes": [
+        {
+          "package": "idna",
+          "from": "3.6",
+          "to": "3.22",
+          "kind": [
+            "dependency"
+          ],
+          "addresses": [
+            "idna/CVE-2024-3651",
+            "idna/CVE-2026-45409"
+          ],
+          "cached": true
+        },
+        {
+          "package": "werkzeug",
+          "from": "3.1.3",
+          "to": "3.1.9",
+          "kind": [
+            "dependency"
+          ],
+          "addresses": [
+            "werkzeug/CVE-2025-66221",
+            "werkzeug/CVE-2026-102598",
+            "werkzeug/CVE-2026-21860",
+            "werkzeug/CVE-2026-27199"
+          ],
+          "cached": true
+        }
+      ],
+      "type": "combined",
+      "projection": {
+        "resolved": [
+          "idna/CVE-2024-3651",
+          "idna/CVE-2026-45409",
+          "werkzeug/CVE-2025-66221",
+          "werkzeug/CVE-2026-102598",
+          "werkzeug/CVE-2026-21860",
+          "werkzeug/CVE-2026-27199"
+        ],
+        "remaining": [
+          "brotli/CVE-2025-6176",
+          "brotli/CVE-2026-111497",
+          "brotlicffi/CVE-2026-111497",
+          "certifi/CVE-2026-144304",
+          "orjson/CVE-2026-111182",
+          "orjson/CVE-2026-111186",
+          "orjson/CVE-2026-111189",
+          "orjson/CVE-2026-120506"
+        ],
+        "introduced": [],
+        "unevaluated_packages": []
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "plan-14",
+      "changes": [
+        {
+          "package": "brotlicffi",
+          "from": "1.1.0.0",
+          "to": "1.2.1.0",
+          "kind": [
+            "dependency"
+          ],
+          "addresses": [
+            "brotlicffi/CVE-2026-111497"
+          ],
+          "cached": true
+        },
+        {
+          "package": "certifi",
+          "from": "2026.5.20",
+          "to": "2026.11.20",
+          "kind": [
+            "dependency"
+          ],
+          "addresses": [
+            "certifi/CVE-2026-144304"
+          ],
+          "cached": true
+        }
+      ],
+      "type": "combined",
+      "projection": {
+        "resolved": [
+          "brotlicffi/CVE-2026-111497",
+          "certifi/CVE-2026-144304"
+        ],
+        "remaining": [
+          "brotli/CVE-2025-6176",
+          "brotli/CVE-2026-111497",
+          "idna/CVE-2024-3651",
+          "idna/CVE-2026-45409",
+          "orjson/CVE-2026-111182",
+          "orjson/CVE-2026-111186",
+          "orjson/CVE-2026-111189",
+          "orjson/CVE-2026-120506",
+          "werkzeug/CVE-2025-66221",
+          "werkzeug/CVE-2026-102598",
+          "werkzeug/CVE-2026-21860",
+          "werkzeug/CVE-2026-27199"
+        ],
+        "introduced": [],
+        "unevaluated_packages": []
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "plan-15",
+      "changes": [
+        {
+          "package": "brotlicffi",
+          "from": "1.1.0.0",
+          "to": "1.2.1.0",
+          "kind": [
+            "dependency"
+          ],
+          "addresses": [
+            "brotlicffi/CVE-2026-111497"
+          ],
+          "cached": true
+        },
+        {
+          "package": "werkzeug",
+          "from": "3.1.3",
+          "to": "3.1.9",
+          "kind": [
+            "dependency"
+          ],
+          "addresses": [
+            "werkzeug/CVE-2025-66221",
+            "werkzeug/CVE-2026-102598",
+            "werkzeug/CVE-2026-21860",
+            "werkzeug/CVE-2026-27199"
+          ],
+          "cached": true
+        }
+      ],
+      "type": "combined",
+      "projection": {
+        "resolved": [
+          "brotlicffi/CVE-2026-111497",
+          "werkzeug/CVE-2025-66221",
+          "werkzeug/CVE-2026-102598",
+          "werkzeug/CVE-2026-21860",
+          "werkzeug/CVE-2026-27199"
+        ],
+        "remaining": [
+          "brotli/CVE-2025-6176",
+          "brotli/CVE-2026-111497",
+          "certifi/CVE-2026-144304",
+          "idna/CVE-2024-3651",
+          "idna/CVE-2026-45409",
+          "orjson/CVE-2026-111182",
+          "orjson/CVE-2026-111186",
+          "orjson/CVE-2026-111189",
+          "orjson/CVE-2026-120506"
+        ],
+        "introduced": [],
+        "unevaluated_packages": []
+      },
+      "status": "unverified"
+    },
+    {
+      "id": "plan-16",
+      "changes": [
+        {
+          "package": "certifi",
+          "from": "2026.5.20",
+          "to": "2026.11.20",
+          "kind": [
+            "dependency"
+          ],
+          "addresses": [
+            "certifi/CVE-2026-144304"
+          ],
+          "cached": true
+        },
+        {
+          "package": "werkzeug",
+          "from": "3.1.3",
+          "to": "3.1.9",
+          "kind": [
+            "dependency"
+          ],
+          "addresses": [
+            "werkzeug/CVE-2025-66221",
+            "werkzeug/CVE-2026-102598",
+            "werkzeug/CVE-2026-21860",
+            "werkzeug/CVE-2026-27199"
+          ],
+          "cached": true
+        }
+      ],
+      "type": "combined",
+      "projection": {
+        "resolved": [
+          "certifi/CVE-2026-144304",
+          "werkzeug/CVE-2025-66221",
+          "werkzeug/CVE-2026-102598",
+          "werkzeug/CVE-2026-21860",
+          "werkzeug/CVE-2026-27199"
+        ],
+        "remaining": [
+          "brotli/CVE-2025-6176",
+          "brotli/CVE-2026-111497",
+          "brotlicffi/CVE-2026-111497",
+          "idna/CVE-2024-3651",
+          "idna/CVE-2026-45409",
+          "orjson/CVE-2026-111182",
+          "orjson/CVE-2026-111186",
+          "orjson/CVE-2026-111189",
+          "orjson/CVE-2026-120506"
+        ],
+        "introduced": [],
+        "unevaluated_packages": []
+      },
+      "status": "unverified"
+    }
+  ],
+  "missing_baseline_wheels": [],
+  "no_upgrade_available": [
+    "orjson"
+  ],
+  "manual_review": [
+    {
+      "finding_id": "0274b64eb8ffb9bb68e27010",
+      "status": "unverified",
+      "action": "Review decoded response sizes and the origin of compressed input. Compression alone does not call the decoder.",
+      "condition": "Review decoded response sizes and the origin of compressed input. Compression alone does not call the decoder.",
+      "reference": "https://osv.dev/vulnerability/GHSA-2qfp-q593-8484"
+    },
+    {
+      "finding_id": "df8675a687c345ecadf1e638",
+      "status": "unverified",
+      "action": "Review decoded response sizes and the origin of compressed input. Compression alone does not call the decoder.",
+      "condition": "Review decoded response sizes and the origin of compressed input. Compression alone does not call the decoder.",
+      "reference": "https://osv.dev/vulnerability/GHSA-9v8h-qqgm-4m35"
+    },
+    {
+      "finding_id": "0a451386f48302692fffa853",
+      "status": "unverified",
+      "action": "Confirm the linked decoder version and source of compressed input.",
+      "condition": "Confirm the linked decoder version and source of compressed input.",
+      "reference": "https://osv.dev/vulnerability/GHSA-9v8h-qqgm-4m35"
+    },
+    {
+      "finding_id": "a94050491f0a0fe9e067e76d",
+      "status": "unverified",
+      "action": "Confirm which certificate bundle is loaded for TLS verification. Retrieving the path alone does not prove that a certificate was accepted.",
+      "condition": "Confirm which certificate bundle is loaded for TLS verification. Retrieving the path alone does not prove that a certificate was accepted.",
+      "reference": "https://osv.dev/vulnerability/GHSA-6q48-6c7w-9gw2"
+    },
+    {
+      "finding_id": "d92c581dd71f02d5fb6e286f",
+      "status": "unverified",
+      "action": "Limit domain input length before conversion, including content supplied through staff tools. Confirm that the limit is applied on every entry path.",
+      "condition": "Input size and any validation before domain conversion require review.",
+      "reference": "https://github.com/kjd/idna/security/advisories/GHSA-jjg7-2v4v-x38h"
+    },
+    {
+      "finding_id": "c0f49141ec3b021c3d770abd",
+      "status": "unverified",
+      "action": "Limit domain input length before conversion, including content supplied through staff tools. Confirm that the limit is applied on every entry path.",
+      "condition": "Input size and any validation before domain conversion require review.",
+      "reference": "https://github.com/kjd/idna/security/advisories/GHSA-65pc-fj4g-8rjx"
+    },
+    {
+      "finding_id": "67b1c0c8b966b4a599ebef8a",
+      "status": "unverified",
+      "action": "Review the data type and origin. Check the linked advisory for required runtime conditions.",
+      "condition": "Review the data type and origin. Check the linked advisory for required runtime conditions.",
+      "reference": "https://osv.dev/vulnerability/PYSEC-2026-4403"
+    },
+    {
+      "finding_id": "56b9c19aa29efe9074460131",
+      "status": "unverified",
+      "action": "Review the data type and origin. Check the linked advisory for required runtime conditions.",
+      "condition": "Review the data type and origin. Check the linked advisory for required runtime conditions.",
+      "reference": "https://osv.dev/vulnerability/PYSEC-2026-4404"
+    },
+    {
+      "finding_id": "9d1a57b7109e3aa64a5de748",
+      "status": "unverified",
+      "action": "Review the data type and origin. Check the linked advisory for required runtime conditions.",
+      "condition": "Review the data type and origin. Check the linked advisory for required runtime conditions.",
+      "reference": "https://osv.dev/vulnerability/PYSEC-2026-4405"
+    },
+    {
+      "finding_id": "c0ad31c993e463563d6eaaa1",
+      "status": "unverified",
+      "action": "Review the data type and origin. Check the linked advisory for required runtime conditions.",
+      "condition": "Review the data type and origin. Check the linked advisory for required runtime conditions.",
+      "reference": "https://osv.dev/vulnerability/PYSEC-2026-4406"
+    },
+    {
+      "finding_id": "9f5e13d7bc4b1e04d6e40659",
+      "status": "unverified",
+      "action": "Check the deployment OS and restrict file serving to approved directories and known file names. Confirm the restriction on each deployment.",
+      "condition": "Review the target platform and subsequent use of the joined path. Confirm the deployment condition before adjusting priority.",
+      "reference": "https://github.com/pallets/werkzeug/security/advisories/GHSA-87hc-h4r5-73f7"
+    },
+    {
+      "finding_id": "16760c1f376928d770698bc4",
+      "status": "unverified",
+      "action": "Check the deployment OS and restrict file serving to approved directories and known file names. Confirm the restriction on each deployment.",
+      "condition": "Review the target platform and subsequent use of the joined path. Confirm the deployment condition before adjusting priority.",
+      "reference": "https://github.com/pallets/werkzeug/security/advisories/GHSA-hgf8-39gv-g3f2"
+    },
+    {
+      "finding_id": "fc8af5792400cc6fb4eb105b",
+      "status": "unverified",
+      "action": "Check the deployment OS and restrict file serving to approved directories and known file names. Confirm the restriction on each deployment.",
+      "condition": "Review the target platform and subsequent use of the joined path. Confirm the deployment condition before adjusting priority.",
+      "reference": "https://github.com/pallets/werkzeug/security/advisories/GHSA-29vq-49wr-vm6x"
+    },
+    {
+      "finding_id": "55e5516711ac76cf92e323e9",
+      "status": "unverified",
+      "action": "Check the deployment OS and restrict file serving to approved directories and known file names. Confirm the restriction on each deployment.",
+      "condition": "Review the target platform and subsequent use of the joined path. Confirm the deployment condition before adjusting priority.",
+      "reference": "https://github.com/pallets/werkzeug/security/advisories/GHSA-g6x2-hccm-hh4m"
+    }
+  ],
+  "search": {
+    "max_candidates": 16,
+    "excluded_targets": [],
+    "omitted_combinations": 15,
+    "policy": "Up to five targets and two stable versions each. Projections change only listed pins."
+  }
+}

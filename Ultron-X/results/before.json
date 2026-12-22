@@ -1,0 +1,64 @@
+{
+  "product-catalogue-core.zip": {
+    "sha256": "d22c054f3e6264535107aaa56ccd2836c55d6e38a635d017e96aedc84392d010",
+    "elapsed_seconds": 0.24,
+    "python_files": 32,
+    "summary": {
+      "reachability": {
+        "reachable": 1,
+        "no_path_found": 0,
+        "unknown": 1
+      },
+      "priorities": {
+        "low": 0,
+        "medium": 1,
+        "high": 0,
+        "critical": 1,
+        "review": 0
+      },
+      "packages": 2,
+      "unresolved": 0,
+      "version_matches": 2,
+      "packages_with_matches": 2,
+      "transitive": 0,
+      "incomplete_advisory_data": 0,
+      "missing_dependency_edges": 0,
+      "warning_count": 2
+    },
+    "mapped": 1,
+    "worker": "completed",
+    "usage_counts": null,
+    "conditions": 0
+  },
+  "product-catalogue.zip": {
+    "sha256": "aace5a1f40afede49036d24faafe36863cf914319c5392bf58dfaf51a788d83b",
+    "elapsed_seconds": 0.187,
+    "python_files": 38,
+    "summary": {
+      "reachability": {
+        "reachable": 1,
+        "no_path_found": 0,
+        "unknown": 70
+      },
+      "priorities": {
+        "low": 0,
+        "medium": 20,
+        "high": 43,
+        "critical": 8,
+        "review": 0
+      },
+      "packages": 9,
+      "unresolved": 0,
+      "version_matches": 71,
+      "packages_with_matches": 6,
+      "transitive": 0,
+      "incomplete_advisory_data": 0,
+      "missing_dependency_edges": 0,
+      "warning_count": 2
+    },
+    "mapped": 1,
+    "worker": "completed",
+    "usage_counts": null,
+    "conditions": 0
+  }
+}

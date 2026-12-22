@@ -1,0 +1,60 @@
+v24.24.0
+
+> ultron-x-islands@1.0.0 lint
+> eslint src tests --max-warnings=0
+
+
+> ultron-x-islands@1.0.0 test
+> node --import tsx --test tests/*.test.ts
+
+✔ all bridge chains are continuous in route order (3.55549ms)
+✔ whole snapshot heart weights, floor and manual review (0.161869ms)
+✔ filter covers repeated package names beyond first page (2.000965ms)
+✔ no projection on absent, incomplete or ambiguous comparison (0.334234ms)
+✔ queued jobs are never results (0.276218ms)
+✔ SSE closes after the terminal event and ignores duplicate or outdated messages (0.884075ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 196.704603
+
+> ultron-x-islands@1.0.0 test:legacy
+> node --import tsx --test tests/legacy/tests/*.test.ts
+
+✔ demo counters and deployment assumptions (1.364484ms)
+✔ ranking, tie break, missing requirements and apply guard (1.679079ms)
+✔ all bridge chains are continuous in route order (3.419139ms)
+✔ five valid reports in ZIP, including PDF header and machine-readable counts (108.182726ms)
+✔ passing individual upgrades do not verify an untested combination (0.392069ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 365.122608
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> ultron-x-islands@1.0.0 build
+> tsc --noEmit && vite build
+
+vite v6.4.6 building for production...
+transforming...
+✓ 1043 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                                    0.72 kB │ gzip:   0.45 kB
+dist/ui-assets/press-start-2p-latin-400-normal-KLytu4cr.woff       6.33 kB
+dist/ui-assets/vt323-latin-400-normal-Dqn9ZSPj.woff                9.75 kB
+dist/ui-assets/press-start-2p-latin-400-normal-_wFEWmAB.woff2     12.51 kB
+dist/ui-assets/vt323-latin-400-normal-wDgJuOC9.woff2              17.94 kB
+dist/ui-assets/index-uyEgpXcu.css                                 20.56 kB │ gzip:   6.31 kB
+dist/ui-assets/jszip.min-DgFB6JtO.js                              97.69 kB │ gzip:  30.38 kB
+dist/ui-assets/World-Dgzb85MD.js                                 152.67 kB │ gzip:  51.58 kB
+dist/ui-assets/index-DiDsofqx.js                               1,150.42 kB │ gzip: 331.90 kB
+✓ built in 4.58s

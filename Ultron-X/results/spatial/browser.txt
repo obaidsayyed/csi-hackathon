@@ -1,0 +1,45 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> ultron-x-spatial@2.0.0 test:browser
+> playwright test
+
+[WebServer] INFO:     Started server process [249]
+[WebServer] INFO:     Waiting for application startup.
+[WebServer] INFO:     Application startup complete.
+[WebServer] INFO:     Uvicorn running on http://127.0.0.1:4199 (Press CTRL+C to quit)
+
+Running 23 tests using 1 worker
+
+(node:251) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 tests/dual.spec.ts:23:1 › Studio, World and downloaded review share the same backend scan and context (20.7s)
+  ✓   2 tests/dual.spec.ts:84:1 › Mobile Studio accepts a project ZIP, preserves the selected ranking on mode switch and restores the project (11.2s)
+  ✓   3 tests/dual.spec.ts:113:1 › Local KEV metadata sample shows a linked CISA entry and score in Studio (3.3s)
+  ✓   4 tests/dual.spec.ts:130:1 › Animated Studio works with unavailable Docker and does not invent a success (6.9s)
+  ✓   5 tests/dual.spec.ts:154:1 › World close-up retains pause, resume and Escape controls (12.8s)
+  ✓   6 tests/evidence.spec.ts:4:1 › both views explain unknown findings from the same project and filter the evidence (15.4s)
+GENERATED_STATIC_REGRESSION {"count":71,"pillow":57,"brotli":2,"paths":{"reachable":1,"no_path_found":0,"unknown":70}}
+  ✓   7 tests/spatial.spec.ts:17:1 › Static multi-advisory project keeps every row, usage and backend JSON across views (10.4s)
+  ✓   8 tests/spatial.spec.ts:73:1 › World routes survive direct entry, refresh, Back and Forward with a visible Studio dock (13.4s)
+  ✓   9 tests/spatial.spec.ts:95:1 › Switching during a real result request keeps one job and the original upload for verification (4.8s)
+  ✓  10 tests/spatial.spec.ts:139:1 › WebGL Studio retains one canvas across all four steps and switches through the honeycomb (42.6s)
+  ✓  11 tests/spatial.spec.ts:173:1 › Static core example shows actual call evidence, a complete inventory and scan history (8.4s)
+  ✓  12 tests/spatial.spec.ts:198:1 › Studio report sheets download real files from the original review (5.3s)
+  ✓  13 tests/workflow.spec.ts:27:1 › empty state, ZIP scan, three classes, context sequence, evidence and saved answers (2.6s)
+  ✓  14 tests/workflow.spec.ts:63:1 › real folder picker, source-only change, invalid ZIP and zero matches (3.8s)
+  ✓  15 tests/workflow.spec.ts:93:1 › single finding, fallback polling, paging, repeated scopes and filters (5.0s)
+  ✓  16 tests/workflow.spec.ts:116:1 › demo, verification link, assistant, all exports, history and invalidation (14.3s)
+  ✓  17 tests/workflow.spec.ts:181:1 › manual exploration, resume, reduced motion, report previews and settings (5.0s)
+  ✓  18 tests/workflow.spec.ts:202:1 › WebGL world, bridge travel, escape, camera queue, map and reduced motion (31.1s)
+  ✓  19 tests/workflow.spec.ts:223:1 › reload needs re-selection, changed revision refused, new run recovers (12.0s)
+  ✓  20 tests/workflow.spec.ts:253:1 › cancel real job, then drag a valid ZIP, reset demo without deleting prior history (3.9s)
+  ✓  21 tests/workflow.spec.ts:285:1 › desktop fallback completes without WebGL (1.3s)
+UI_TIMING {"view":"compact 390x844","preload_ms":null,"first_ms":616,"elapsed_ms":3909,"worker_ms":[22,21,23],"human_wait_ms":0,"engines":["deterministic","deterministic"],"tested":0,"decision":"unverified","blockers":["docker_unavailable"],"first_under_5s":true,"full_target_met":null}
+  ✓  22 tests/workflow.spec.ts:298:1 › scripted local UI benchmark | 05 then 07 | staff + external (6.2s)
+  ✓  23 tests/workflow.spec.ts:388:1 › WebGL avatar click and real automatic archive travel without duplicate scans (3.3s)
+[WebServer] INFO:     Shutting down
+[WebServer] INFO:     Waiting for application shutdown.
+[WebServer] INFO:     Application shutdown complete.
+[WebServer] INFO:     Finished server process [249]
+
+  23 passed (4.2m)

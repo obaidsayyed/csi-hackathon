@@ -1,0 +1,503 @@
+{
+  "schema": "r5.review.v1",
+  "scan_id": "e16e4df2296d46eaa6ed90265cc21dd5",
+  "verification_id": null,
+  "created_utc": "2026-12-19T20:17:48.344657+00:00",
+  "updated_utc": "2026-12-19T20:17:48.507529+00:00",
+  "catalog": {
+    "source": "OSV PyPI",
+    "schema": 1,
+    "source_sha256": "cb16b58c1ea89587bc2d6288c72ff77547e91506b9eb29deb786f5a11d10d422",
+    "latest_record_modified": "2026-12-19T08:30:03.453603951Z",
+    "records": 26695,
+    "entries": 31898,
+    "withdrawn_skipped": 648,
+    "packages": 13893,
+    "feeds": [
+      {
+        "type": "kev",
+        "sha256": "995789d1d2691cf7b98643f2a1bf927ad3aeb4bc507d8ffbdd6b7907c1268bd1",
+        "records": 1861,
+        "published": "2026-12-18T19:46:51.5617Z",
+        "version": "2026.12.18"
+      },
+      {
+        "type": "epss",
+        "sha256": "3601cd2e367391ef13140862d4aedd6c5b7d39a1f99270f7ff4d6d130a00d920",
+        "records": 430779,
+        "model_version": "v2026.06.15",
+        "published": "2026-12-19T12:00:20Z"
+      }
+    ],
+    "built_utc": "2026-12-19T08:59:44.303461+00:00",
+    "revision": "54a2e8d4c1ccf5e28432bc548382b5ddebeebe9f39ea29a11c3fd340a41caf77"
+  },
+  "strategy": null,
+  "summary": {
+    "reachability": {
+      "reachable": 1,
+      "no_path_found": 1,
+      "unknown": 1
+    },
+    "priorities": {
+      "low": 0,
+      "medium": 2,
+      "high": 0,
+      "critical": 1,
+      "review": 0
+    },
+    "packages": 3,
+    "unresolved": 0,
+    "version_matches": 3,
+    "packages_with_matches": 3,
+    "transitive": 0,
+    "incomplete_advisory_data": 0,
+    "missing_dependency_edges": 0,
+    "warning_count": 1
+  },
+  "conclusion": "No verification job attached. Proposed changes have not been evaluated in this report.",
+  "limits": "Static reachability cannot establish exploitability. A tested alternative does not change the original project.",
+  "priority_order": [
+    "2575338133fd428fa0cbbdb6",
+    "34730f67767b240ec94da530",
+    "d7b5ffb69f9759db7fa1100f"
+  ],
+  "original": {
+    "scope": "PyPI version matches and bounded static analysis. No runtime or exploitability verdict.",
+    "summary": {
+      "reachability": {
+        "reachable": 1,
+        "no_path_found": 1,
+        "unknown": 1
+      },
+      "priorities": {
+        "low": 0,
+        "medium": 2,
+        "high": 0,
+        "critical": 1,
+        "review": 0
+      },
+      "packages": 3,
+      "unresolved": 0,
+      "version_matches": 3,
+      "packages_with_matches": 3,
+      "transitive": 0,
+      "incomplete_advisory_data": 0,
+      "missing_dependency_edges": 0,
+      "warning_count": 1
+    },
+    "catalog": {
+      "source": "OSV PyPI",
+      "schema": 1,
+      "source_sha256": "cb16b58c1ea89587bc2d6288c72ff77547e91506b9eb29deb786f5a11d10d422",
+      "latest_record_modified": "2026-12-19T08:30:03.453603951Z",
+      "records": 26695,
+      "entries": 31898,
+      "withdrawn_skipped": 648,
+      "packages": 13893,
+      "feeds": [
+        {
+          "type": "kev",
+          "sha256": "995789d1d2691cf7b98643f2a1bf927ad3aeb4bc507d8ffbdd6b7907c1268bd1",
+          "records": 1861,
+          "published": "2026-12-18T19:46:51.5617Z",
+          "version": "2026.12.18"
+        },
+        {
+          "type": "epss",
+          "sha256": "3601cd2e367391ef13140862d4aedd6c5b7d39a1f99270f7ff4d6d130a00d920",
+          "records": 430779,
+          "model_version": "v2026.06.15",
+          "published": "2026-12-19T12:00:20Z"
+        }
+      ],
+      "built_utc": "2026-12-19T08:59:44.303461+00:00",
+      "revision": "54a2e8d4c1ccf5e28432bc548382b5ddebeebe9f39ea29a11c3fd340a41caf77"
+    },
+    "manifest_fingerprint": "c96a3a8d788a4e977012a26258ac9bb6242a817219eb3bab37007ecc62e8cf9d",
+    "source_fingerprint": "df03e3edd9a61f907418682765763380947ba82d5a6af33e9b6d9081dd7c99fb",
+    "analysis": {
+      "policy_version": "2.1",
+      "mapping_revision": "2026-12-19.1",
+      "catalogued_mappings": 13,
+      "mapped_findings": 2,
+      "worker": "completed",
+      "semgrep": {
+        "status": "disabled"
+      },
+      "omissions": [],
+      "unassigned_sources": 0,
+      "scopes": {
+        ".": {
+          "files": 2,
+          "parsed": 2,
+          "excluded_tests_or_setup": 0,
+          "entries": 1,
+          "call_edges": 4,
+          "limitations": [],
+          "uncertain_modules": []
+        }
+      },
+      "coverage_note": "Static paths only. Tests, setup scripts, library internals and runtime dispatch are outside full coverage. Input origins indicate possible flow, not confirmed control."
+    },
+    "input": {
+      "python_files": 2,
+      "source_bytes": 345,
+      "omitted_sources": 0,
+      "files_seen": 3,
+      "manifests": [
+        "requirements.txt"
+      ],
+      "bytes_read": 98,
+      "skipped_files": 0,
+      "cached_manifests": 0
+    },
+    "packages": [
+      {
+        "scope": ".",
+        "name": "idna",
+        "version": "3.10",
+        "relationship": "declared",
+        "dependency_path": [],
+        "path_truncated": false,
+        "evidence": [
+          {
+            "path": "requirements.txt",
+            "line": 2,
+            "specifier": "==3.10",
+            "role": "declared",
+            "version": "3.10"
+          }
+        ],
+        "status": "matched"
+      },
+      {
+        "scope": ".",
+        "name": "pyyaml",
+        "version": "5.3.1",
+        "relationship": "declared",
+        "dependency_path": [],
+        "path_truncated": false,
+        "evidence": [
+          {
+            "path": "requirements.txt",
+            "line": 3,
+            "specifier": "==5.3.1",
+            "role": "declared",
+            "version": "5.3.1"
+          }
+        ],
+        "status": "matched"
+      },
+      {
+        "scope": ".",
+        "name": "requests",
+        "version": "2.32.4",
+        "relationship": "declared",
+        "dependency_path": [],
+        "path_truncated": false,
+        "evidence": [
+          {
+            "path": "requirements.txt",
+            "line": 4,
+            "specifier": "==2.32.4",
+            "role": "declared",
+            "version": "2.32.4"
+          }
+        ],
+        "status": "matched"
+      }
+    ],
+    "edges": [],
+    "findings": [
+      {
+        "advisory_id": "CVE-2026-45409",
+        "identifiers": [
+          "CVE-2026-45409",
+          "GHSA-65pc-fj4g-8rjx",
+          "PYSEC-2026-215"
+        ],
+        "sources": [
+          "https://osv.dev/vulnerability/GHSA-65pc-fj4g-8rjx",
+          "https://osv.dev/vulnerability/PYSEC-2026-215"
+        ],
+        "severity_labels": [
+          "MEDIUM"
+        ],
+        "published_fixes": [
+          "3.15"
+        ],
+        "context": {
+          "CVE-2026-45409": {
+            "percentile": 0.39918,
+            "epss": 0.00441
+          }
+        },
+        "basis": "version_match",
+        "reachability": "reachable",
+        "exploitability": "not_assessed",
+        "package": "idna",
+        "version": "3.10",
+        "scope": ".",
+        "relationship": "declared",
+        "threat": {
+          "kev": "not_listed",
+          "listed": [],
+          "epss_cve": "CVE-2026-45409",
+          "epss": 0.00441,
+          "percentile": 0.39918,
+          "epss_date": "2026-12-19",
+          "kev_date": "2026-12-18",
+          "current_at_scan": true,
+          "scored_aliases": 1,
+          "cve_count": 1
+        },
+        "assessment": {
+          "mapping": {
+            "package": "idna",
+            "advisory": "CVE-2026-45409",
+            "versions": ">=2,<3.14",
+            "symbols": [
+              "idna.encode",
+              "idna.core.encode"
+            ],
+            "reference": "https://github.com/kjd/idna/security/advisories/GHSA-65pc-fj4g-8rjx",
+            "condition": "Input size and any validation before domain conversion require review.",
+            "platform": null
+          },
+          "classification": "reachable",
+          "reason_code": "supported_path",
+          "reason": "A static call path reaches a reviewed API. Runtime conditions remain unverified.",
+          "call_path": [
+            {
+              "kind": "script",
+              "symbol": "app",
+              "file": "app.py",
+              "line": 11
+            },
+            {
+              "kind": "local_call",
+              "file": "app.py",
+              "line": 12,
+              "symbol": "app.preview",
+              "defined_in": "app.py",
+              "definition_line": 6
+            },
+            {
+              "kind": "local_call",
+              "file": "app.py",
+              "line": 8,
+              "symbol": "formatting.display_name",
+              "defined_in": "formatting.py",
+              "definition_line": 4
+            },
+            {
+              "kind": "affected_call",
+              "file": "formatting.py",
+              "line": 5,
+              "symbol": "idna.encode"
+            }
+          ],
+          "input_origin": {
+            "kind": "r5.input.input",
+            "file": "app.py",
+            "line": 7
+          },
+          "observations": 1,
+          "questions": {
+            "exposure": {
+              "prompt": "Who can use this feature in the deployed application?",
+              "choices": [
+                "public",
+                "staff",
+                "local",
+                "unknown"
+              ]
+            },
+            "input_control": {
+              "prompt": "Who creates the input, including content forwarded by staff?",
+              "choices": [
+                "external",
+                "internal",
+                "fixed",
+                "unknown"
+              ]
+            }
+          },
+          "answers": {},
+          "history": [],
+          "priority": "medium",
+          "rationale": [
+            {
+              "code": "severity",
+              "text": "The highest recognised advisory severity is medium."
+            },
+            {
+              "code": "supported_call",
+              "text": "The application has a supported path to the mapped API."
+            },
+            {
+              "code": "input_observed",
+              "text": "A possible input source flows to the relevant argument. Its owner is unverified."
+            },
+            {
+              "code": "review_context",
+              "text": "Access restrictions alone do not establish who creates the content."
+            }
+          ]
+        },
+        "finding_id": "34730f67767b240ec94da530"
+      },
+      {
+        "advisory_id": "CVE-2020-14343",
+        "identifiers": [
+          "CVE-2020-14343",
+          "GHSA-8q59-q68h-6hv4",
+          "PYSEC-2021-142"
+        ],
+        "sources": [
+          "https://osv.dev/vulnerability/GHSA-8q59-q68h-6hv4",
+          "https://osv.dev/vulnerability/PYSEC-2021-142"
+        ],
+        "severity_labels": [
+          "CRITICAL"
+        ],
+        "published_fixes": [
+          "5.4"
+        ],
+        "context": {
+          "CVE-2020-14343": {
+            "percentile": 0.9388,
+            "epss": 0.0624
+          }
+        },
+        "basis": "version_match",
+        "reachability": "no_path_found",
+        "exploitability": "not_assessed",
+        "package": "pyyaml",
+        "version": "5.3.1",
+        "scope": ".",
+        "relationship": "declared",
+        "threat": {
+          "kev": "not_listed",
+          "listed": [],
+          "epss_cve": "CVE-2020-14343",
+          "epss": 0.0624,
+          "percentile": 0.9388,
+          "epss_date": "2026-12-19",
+          "kev_date": "2026-12-18",
+          "current_at_scan": true,
+          "scored_aliases": 1,
+          "cve_count": 1
+        },
+        "assessment": {
+          "mapping": {
+            "package": "pyyaml",
+            "advisory": "CVE-2020-14343",
+            "versions": ">=5.1,<5.4",
+            "symbols": [
+              "yaml.full_load",
+              "yaml.FullLoader",
+              "yaml.load"
+            ],
+            "reference": "https://github.com/advisories/GHSA-8q59-q68h-6hv4",
+            "condition": "Review the origin of YAML content. For yaml.load only explicit FullLoader qualifies.",
+            "platform": null
+          },
+          "classification": "no_path_found",
+          "reason_code": "no_supported_path",
+          "reason": "No path from the supported entry points reached a mapped API within this analysis.",
+          "call_path": [],
+          "input_origin": null,
+          "observations": 0,
+          "questions": {},
+          "answers": {},
+          "history": [],
+          "priority": "critical",
+          "rationale": [
+            {
+              "code": "severity",
+              "text": "The highest recognised advisory severity is critical."
+            },
+            {
+              "code": "limited_negative",
+              "text": "No supported path was found. Keep the baseline pending review."
+            }
+          ]
+        },
+        "finding_id": "2575338133fd428fa0cbbdb6"
+      },
+      {
+        "advisory_id": "CVE-2026-25645",
+        "identifiers": [
+          "CVE-2026-25645",
+          "GHSA-gc5v-m9x4-r6x2",
+          "PYSEC-2026-2275"
+        ],
+        "sources": [
+          "https://osv.dev/vulnerability/GHSA-gc5v-m9x4-r6x2",
+          "https://osv.dev/vulnerability/PYSEC-2026-2275"
+        ],
+        "severity_labels": [
+          "MEDIUM"
+        ],
+        "published_fixes": [
+          "2.33.0"
+        ],
+        "context": {
+          "CVE-2026-25645": {
+            "percentile": 0.24211,
+            "epss": 0.00301
+          }
+        },
+        "basis": "version_match",
+        "reachability": "unknown",
+        "exploitability": "not_assessed",
+        "package": "requests",
+        "version": "2.32.4",
+        "scope": ".",
+        "relationship": "declared",
+        "threat": {
+          "kev": "not_listed",
+          "listed": [],
+          "epss_cve": "CVE-2026-25645",
+          "epss": 0.00301,
+          "percentile": 0.24211,
+          "epss_date": "2026-12-19",
+          "kev_date": "2026-12-18",
+          "current_at_scan": true,
+          "scored_aliases": 1,
+          "cve_count": 1
+        },
+        "assessment": {
+          "mapping": null,
+          "classification": "unknown",
+          "reason_code": "no_mapping",
+          "reason": "No reviewed function mapping covers this package, advisory and version.",
+          "call_path": [],
+          "input_origin": null,
+          "observations": 0,
+          "questions": {},
+          "answers": {},
+          "history": [],
+          "priority": "medium",
+          "rationale": [
+            {
+              "code": "severity",
+              "text": "The highest recognised advisory severity is medium."
+            },
+            {
+              "code": "insufficient_evidence",
+              "text": "Keep the baseline priority until coverage improves."
+            }
+          ]
+        },
+        "finding_id": "d7b5ffb69f9759db7fa1100f"
+      }
+    ],
+    "warnings": [
+      "No parent relationships supplied. Transitive coverage is unknown."
+    ]
+  },
+  "verification": null
+}

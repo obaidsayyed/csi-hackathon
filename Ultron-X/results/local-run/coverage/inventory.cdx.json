@@ -1,0 +1,114 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-19T20:17:48.507529+00:00",
+    "component": {
+      "type": "application",
+      "name": "Ultron X project e16e4df2296d46eaa6ed90265cc21dd5",
+      "bom-ref": "original",
+      "version": "c96a3a8d788a4e97"
+    },
+    "properties": [
+      {
+        "name": "r5:feeds",
+        "value": "[{\"type\": \"kev\", \"sha256\": \"995789d1d2691cf7b98643f2a1bf927ad3aeb4bc507d8ffbdd6b7907c1268bd1\", \"records\": 1861, \"published\": \"2026-12-18T19:46:51.5617Z\", \"version\": \"2026.12.18\"}, {\"type\": \"epss\", \"sha256\": \"3601cd2e367391ef13140862d4aedd6c5b7d39a1f99270f7ff4d6d130a00d920\", \"records\": 430779, \"model_version\": \"v2026.06.15\", \"published\": \"2026-12-19T12:00:20Z\"}]"
+      },
+      {
+        "name": "r5:scan_id",
+        "value": "e16e4df2296d46eaa6ed90265cc21dd5"
+      },
+      {
+        "name": "r5:catalog_built_utc",
+        "value": "2026-12-19T08:59:44.303461+00:00"
+      },
+      {
+        "name": "r5:catalog_revision",
+        "value": "54a2e8d4c1ccf5e28432bc548382b5ddebeebe9f39ea29a11c3fd340a41caf77"
+      },
+      {
+        "name": "r5:inventory",
+        "value": "original project"
+      },
+      {
+        "name": "r5:unresolved",
+        "value": "0"
+      },
+      {
+        "name": "r5:missing_edges",
+        "value": "0"
+      },
+      {
+        "name": "r5:limitations",
+        "value": "Static reachability cannot establish exploitability. A tested alternative does not change the original project."
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "idna",
+      "bom-ref": "p0",
+      "properties": [
+        {
+          "name": "r5:directory",
+          "value": "."
+        },
+        {
+          "name": "r5:relationship",
+          "value": "declared"
+        },
+        {
+          "name": "r5:status",
+          "value": "matched"
+        }
+      ],
+      "version": "3.10",
+      "purl": "pkg:pypi/idna@3.10"
+    },
+    {
+      "type": "library",
+      "name": "pyyaml",
+      "bom-ref": "p1",
+      "properties": [
+        {
+          "name": "r5:directory",
+          "value": "."
+        },
+        {
+          "name": "r5:relationship",
+          "value": "declared"
+        },
+        {
+          "name": "r5:status",
+          "value": "matched"
+        }
+      ],
+      "version": "5.3.1",
+      "purl": "pkg:pypi/pyyaml@5.3.1"
+    },
+    {
+      "type": "library",
+      "name": "requests",
+      "bom-ref": "p2",
+      "properties": [
+        {
+          "name": "r5:directory",
+          "value": "."
+        },
+        {
+          "name": "r5:relationship",
+          "value": "declared"
+        },
+        {
+          "name": "r5:status",
+          "value": "matched"
+        }
+      ],
+      "version": "2.32.4",
+      "purl": "pkg:pypi/requests@2.32.4"
+    }
+  ],
+  "dependencies": []
+}

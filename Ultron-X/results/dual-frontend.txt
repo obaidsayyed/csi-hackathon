@@ -1,0 +1,81 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> ultron-x-console@2.0.0 format:check
+> prettier --check src tests *.ts *.js *.html package.json README.md
+
+Checking formatting...
+All matched files use Prettier code style!
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> ultron-x-console@2.0.0 lint
+> eslint src tests --max-warnings=0
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> ultron-x-console@2.0.0 test
+> node --import tsx --test tests/*.test.ts
+
+✔ all bridge chains are continuous in route order (3.970467ms)
+✔ whole snapshot heart weights, floor and manual review (0.25704ms)
+✔ filter covers repeated package names beyond first page (3.082184ms)
+✔ no projection on absent, incomplete or ambiguous comparison (0.339982ms)
+✔ queued jobs are never results (0.245422ms)
+✔ SSE closes after the terminal event and ignores duplicate or outdated messages (0.952867ms)
+✔ each island animates at rest with bounded instance buffers and deterministic poses (46.205275ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 477.510626
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> ultron-x-console@2.0.0 test:legacy
+> node --import tsx --test tests/legacy/tests/*.test.ts
+
+✔ demo counters and deployment assumptions (1.711469ms)
+✔ ranking, tie break, missing requirements and apply guard (1.488269ms)
+✔ all bridge chains are continuous in route order (3.530928ms)
+✔ five valid reports in ZIP, including PDF header and machine-readable counts (115.790819ms)
+✔ passing individual upgrades do not verify an untested combination (0.362976ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 357.825123
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> ultron-x-console@2.0.0 build
+> tsc --noEmit && vite build
+
+vite v6.4.6 building for production...
+transforming...
+✓ 3243 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                                   0.72 kB │ gzip:   0.45 kB
+dist/ui-assets/press-start-2p-latin-400-normal-KLytu4cr.woff      6.33 kB
+dist/ui-assets/vt323-latin-400-normal-Dqn9ZSPj.woff               9.75 kB
+dist/ui-assets/press-start-2p-latin-400-normal-_wFEWmAB.woff2    12.51 kB
+dist/ui-assets/vt323-latin-400-normal-wDgJuOC9.woff2             17.94 kB
+dist/ui-assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2   40.40 kB
+dist/ui-assets/inter-latin-wght-normal-B-_oQOMI.woff2            48.37 kB
+dist/ui-assets/WorldApp-CFezQDNm.css                              0.48 kB │ gzip:   0.22 kB
+dist/ui-assets/index-BcTiukZ-.css                                 7.43 kB │ gzip:   2.26 kB
+dist/ui-assets/Settings-0k6XbVR1.js                               1.04 kB │ gzip:   0.60 kB
+dist/ui-assets/Fixes-CMNMtNXv.js                                  7.63 kB │ gzip:   2.85 kB
+dist/ui-assets/Reports-CUbIv0Iq.js                               34.22 kB │ gzip:  11.49 kB
+dist/ui-assets/ScrollTrigger-DaF8cvux.js                         44.09 kB │ gzip:  18.29 kB
+dist/ui-assets/gsap-DesPKNd8.js                                  71.28 kB │ gzip:  28.10 kB
+dist/ui-assets/jszip.min-D7EhQ4zz.js                             97.69 kB │ gzip:  30.38 kB
+dist/ui-assets/World-DBXPV_hP.js                                162.46 kB │ gzip:  55.99 kB
+dist/ui-assets/Dashboard-CN9BSUUa.js                            461.74 kB │ gzip: 127.55 kB
+dist/ui-assets/index-BCIwo6-m.js                                674.93 kB │ gzip: 216.22 kB
+dist/ui-assets/WorldApp-DOFwoLXf.js                             705.20 kB │ gzip: 183.27 kB
+✓ built in 8.19s

@@ -1,0 +1,38 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> ultron-x-console@2.0.0 test:browser
+> playwright test
+
+[WebServer] INFO:     Started server process [38]
+[WebServer] INFO:     Waiting for application startup.
+[WebServer] INFO:     Application startup complete.
+[WebServer] INFO:     Uvicorn running on http://127.0.0.1:4199 (Press CTRL+C to quit)
+
+Running 17 tests using 1 worker
+
+(node:40) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 tests/dual.spec.ts:15:1 › Console, World and downloaded review share the same backend scan and context (5.8s)
+  ✓   2 tests/dual.spec.ts:68:1 › Mobile Console accepts a project ZIP, preserves the selected ranking on mode switch and restores the project (2.9s)
+  ✓   3 tests/dual.spec.ts:89:1 › Local KEV metadata sample shows a linked CISA entry and score in Console (1.0s)
+  ✓   4 tests/dual.spec.ts:104:1 › Animated Console works with unavailable Docker and does not invent a success (5.5s)
+  ✓   5 tests/dual.spec.ts:124:1 › World close-up retains pause, resume and Escape controls (6.3s)
+  ✓   6 tests/evidence.spec.ts:4:1 › both views explain unknown findings from the same project and filter the evidence (3.6s)
+  ✓   7 tests/workflow.spec.ts:28:1 › empty state, ZIP scan, three classes, context sequence, evidence and saved answers (1.3s)
+  ✓   8 tests/workflow.spec.ts:64:1 › real folder picker, source-only change, invalid ZIP and zero matches (1.5s)
+  ✓   9 tests/workflow.spec.ts:94:1 › single finding, fallback polling, paging, repeated scopes and filters (3.4s)
+  ✓  10 tests/workflow.spec.ts:117:1 › demo, verification link, assistant, all exports, history and invalidation (7.0s)
+  ✓  11 tests/workflow.spec.ts:182:1 › manual exploration, resume, reduced motion, report previews and settings (1.5s)
+  ✓  12 tests/workflow.spec.ts:203:1 › WebGL world, bridge travel, escape, camera queue, map and reduced motion (17.1s)
+  ✓  13 tests/workflow.spec.ts:224:1 › reload needs re-selection, changed revision refused, new run recovers (8.6s)
+  ✓  14 tests/workflow.spec.ts:254:1 › cancel real job, then drag a valid ZIP, reset demo without deleting prior history (2.8s)
+  ✓  15 tests/workflow.spec.ts:286:1 › desktop fallback completes without WebGL (694ms)
+UI_TIMING {"view":"compact 390x844","preload_ms":null,"first_ms":552,"elapsed_ms":3574,"worker_ms":[12,10,8],"human_wait_ms":0,"engines":["deterministic","deterministic"],"tested":0,"decision":"unverified","blockers":["docker_unavailable"],"first_under_5s":true,"full_target_met":null}
+  ✓  16 tests/workflow.spec.ts:299:1 › scripted local UI benchmark | 05 then 07 | staff + external (5.0s)
+  ✓  17 tests/workflow.spec.ts:389:1 › WebGL avatar click and real automatic archive travel without duplicate scans (1.8s)
+[WebServer] INFO:     Shutting down
+[WebServer] INFO:     Waiting for application shutdown.
+[WebServer] INFO:     Application shutdown complete.
+[WebServer] INFO:     Finished server process [38]
+
+  17 passed (1.3m)

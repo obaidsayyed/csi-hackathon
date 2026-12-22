@@ -1,0 +1,4 @@
+certifi-2026.11.20-py3-none-any.whl: OK
+certifi-2026.5.20-py3-none-any.whl: OK
+idna-3.10-py3-none-any.whl: OK
+idna-3.22-py3-none-any.whl: OK

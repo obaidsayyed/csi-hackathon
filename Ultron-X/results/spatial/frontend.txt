@@ -1,0 +1,90 @@
+> npm run lint
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> ultron-x-spatial@2.0.0 lint
+> eslint src tests --max-warnings=0
+
+> npm run format:check
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> ultron-x-spatial@2.0.0 format:check
+> prettier --check src tests *.ts *.js *.html package.json README.md
+
+Checking formatting...
+All matched files use Prettier code style!
+> npm test
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> ultron-x-spatial@2.0.0 test
+> node --import tsx --test tests/*.test.ts
+
+✔ historical unknowns are searchable without fabricated package evidence (2.01847ms)
+✔ source evidence can be searched without changing the path verdict (0.663665ms)
+✔ all bridge chains are continuous in route order (5.942276ms)
+✔ whole snapshot heart weights, floor and manual review (0.208319ms)
+✔ filter covers repeated package names beyond first page (9.049478ms)
+✔ no projection on absent, incomplete or ambiguous comparison (0.764254ms)
+✔ queued jobs are never results (0.212205ms)
+✔ SSE closes after the terminal event and ignores duplicate or outdated messages (2.282411ms)
+✔ each island animates at rest with bounded instance buffers and deterministic poses (63.184288ms)
+✔ Scoped package graph groups advisory IDs and separates versions and paths (13.940889ms)
+✔ Graph uses recorded parents only when the target version is unambiguous (2.242199ms)
+✔ The bounded canvas retains a selected package and only draws observed input (17.328521ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 571.840672
+> npm run test:legacy
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> ultron-x-spatial@2.0.0 test:legacy
+> node --import tsx --test tests/legacy/tests/*.test.ts
+
+✔ demo counters and deployment assumptions (1.512601ms)
+✔ ranking, tie break, missing requirements and apply guard (4.933559ms)
+✔ all bridge chains are continuous in route order (2.154036ms)
+✔ five valid reports in ZIP, including PDF header and machine-readable counts (170.460858ms)
+✔ passing individual upgrades do not verify an untested combination (0.467872ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 663.938863
+> npm run build
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> ultron-x-spatial@2.0.0 build
+> tsc --noEmit && vite build
+
+vite v6.4.6 building for production...
+transforming...
+✓ 3482 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                                     0.72 kB │ gzip:   0.46 kB
+dist/ui-assets/press-start-2p-latin-400-normal-KLytu4cr.woff        6.33 kB
+dist/ui-assets/vt323-latin-400-normal-Dqn9ZSPj.woff                 9.75 kB
+dist/ui-assets/press-start-2p-latin-400-normal-_wFEWmAB.woff2      12.51 kB
+dist/ui-assets/vt323-latin-400-normal-wDgJuOC9.woff2               17.94 kB
+dist/ui-assets/jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2     40.40 kB
+dist/ui-assets/inter-latin-wght-normal-B-_oQOMI.woff2              48.37 kB
+dist/ui-assets/WorldApp-CFezQDNm.css                                0.48 kB │ gzip:   0.22 kB
+dist/ui-assets/index-CDDuT_Sg.css                                   8.40 kB │ gzip:   2.53 kB
+dist/ui-assets/islands-DLdFvCRo.js                                  1.43 kB │ gzip:   0.81 kB
+dist/ui-assets/Fixes-9ipscdlD.js                                    7.31 kB │ gzip:   2.72 kB
+dist/ui-assets/World-CPCEPc9B.js                                   30.81 kB │ gzip:  13.48 kB
+dist/ui-assets/Reports-PAazoF9z.js                                 32.27 kB │ gzip:  10.95 kB
+dist/ui-assets/WorldApp-DD1H57A1.js                                85.21 kB │ gzip:  33.53 kB
+dist/ui-assets/jszip.min-PHFlAKtv.js                               97.69 kB │ gzip:  30.38 kB
+dist/ui-assets/Fbo-rUN_i3Hm.js                                    134.81 kB │ gzip:  44.05 kB
+dist/ui-assets/Studio-DbLyYa8x.js                                 473.63 kB │ gzip: 164.76 kB
+dist/ui-assets/three.module-cIIC2WOD.js                           690.07 kB │ gzip: 177.27 kB
+dist/ui-assets/index-iZXpazXJ.js                                1,230.11 kB │ gzip: 373.89 kB
+✓ built in 14.36s

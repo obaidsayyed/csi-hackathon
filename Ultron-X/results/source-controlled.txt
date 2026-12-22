@@ -1,0 +1,23 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> ultron-x-console@2.0.0 test:fixtures
+> playwright test --config fixtures.config.ts
+
+[WebServer] INFO:     Started server process [413]
+[WebServer] INFO:     Waiting for application startup.
+[WebServer] INFO:     Application startup complete.
+[WebServer] INFO:     Uvicorn running on http://127.0.0.1:4199 (Press CTRL+C to quit)
+
+Running 3 tests using 1 worker
+
+(node:415) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests/comparison.fixture.ts:4:3 › controlled Docker transcript only · 07-remediation (2.6s)
+  ✓  2 tests/comparison.fixture.ts:4:3 › controlled Docker transcript only · 08-regression (1.7s)
+  ✓  3 tests/comparison.fixture.ts:34:1 › Console strategy selection uses verified backend outcomes only · controlled transcript (4.0s)
+[WebServer] INFO:     Shutting down
+[WebServer] INFO:     Waiting for application shutdown.
+[WebServer] INFO:     Application shutdown complete.
+[WebServer] INFO:     Finished server process [413]
+
+  3 passed (10.0s)

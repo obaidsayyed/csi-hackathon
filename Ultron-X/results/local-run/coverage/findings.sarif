@@ -1,0 +1,419 @@
+{
+  "$schema": "https://docs.oasis-open.org/sarif/sarif/v2.1.0/errata01/os/schemas/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "Ultron X",
+          "version": "0.4.0",
+          "rules": [
+            {
+              "id": "CVE-2020-14343",
+              "shortDescription": {
+                "text": "Dependency advisory CVE-2020-14343"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-8q59-q68h-6hv4"
+            },
+            {
+              "id": "CVE-2026-45409",
+              "shortDescription": {
+                "text": "Dependency advisory CVE-2026-45409"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-65pc-fj4g-8rjx"
+            },
+            {
+              "id": "CVE-2026-25645",
+              "shortDescription": {
+                "text": "Dependency advisory CVE-2026-25645"
+              },
+              "helpUri": "https://osv.dev/vulnerability/GHSA-gc5v-m9x4-r6x2"
+            }
+          ]
+        }
+      },
+      "results": [
+        {
+          "ruleId": "CVE-2020-14343",
+          "ruleIndex": 0,
+          "level": "error",
+          "message": {
+            "text": "pyyaml 5.3.1 matches CVE-2020-14343. Review priority is critical. No path from the supported entry points reached a mapped API within this analysis. Review published fix versions 5.4. Check compatibility before adopting one."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "requirements.txt"
+                },
+                "region": {
+                  "startLine": 3
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "r5FindingId/v1": "2575338133fd428fa0cbbdb6"
+          },
+          "properties": {
+            "r5": {
+              "threat": {
+                "kev": "not_listed",
+                "listed": [],
+                "epss_cve": "CVE-2020-14343",
+                "epss": 0.0624,
+                "percentile": 0.9388,
+                "epss_date": "2026-12-19",
+                "kev_date": "2026-12-18",
+                "current_at_scan": true,
+                "scored_aliases": 1,
+                "cve_count": 1
+              },
+              "intelligence": {
+                "CVE-2020-14343": {
+                  "percentile": 0.9388,
+                  "epss": 0.0624
+                }
+              },
+              "priority": "critical",
+              "reachability": "no_path_found",
+              "reason": "no_supported_path",
+              "rationale": [
+                {
+                  "code": "severity",
+                  "text": "The highest recognised advisory severity is critical."
+                },
+                {
+                  "code": "limited_negative",
+                  "text": "No supported path was found. Keep the baseline pending review."
+                }
+              ],
+              "reported": {},
+              "sources": [
+                "https://osv.dev/vulnerability/GHSA-8q59-q68h-6hv4",
+                "https://osv.dev/vulnerability/PYSEC-2021-142"
+              ],
+              "inputOrigin": null,
+              "advisoryLabels": [
+                "CRITICAL"
+              ],
+              "exploitability": "not_assessed",
+              "scope": "."
+            }
+          }
+        },
+        {
+          "ruleId": "CVE-2026-45409",
+          "ruleIndex": 1,
+          "level": "warning",
+          "message": {
+            "text": "idna 3.10 matches CVE-2026-45409. Review priority is medium. A static call path reaches a reviewed API. Runtime conditions remain unverified. Review published fix versions 3.15. Check compatibility before adopting one."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "formatting.py"
+                },
+                "region": {
+                  "startLine": 5
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "r5FindingId/v1": "34730f67767b240ec94da530"
+          },
+          "properties": {
+            "r5": {
+              "threat": {
+                "kev": "not_listed",
+                "listed": [],
+                "epss_cve": "CVE-2026-45409",
+                "epss": 0.00441,
+                "percentile": 0.39918,
+                "epss_date": "2026-12-19",
+                "kev_date": "2026-12-18",
+                "current_at_scan": true,
+                "scored_aliases": 1,
+                "cve_count": 1
+              },
+              "intelligence": {
+                "CVE-2026-45409": {
+                  "percentile": 0.39918,
+                  "epss": 0.00441
+                }
+              },
+              "priority": "medium",
+              "reachability": "reachable",
+              "reason": "supported_path",
+              "rationale": [
+                {
+                  "code": "severity",
+                  "text": "The highest recognised advisory severity is medium."
+                },
+                {
+                  "code": "supported_call",
+                  "text": "The application has a supported path to the mapped API."
+                },
+                {
+                  "code": "input_observed",
+                  "text": "A possible input source flows to the relevant argument. Its owner is unverified."
+                },
+                {
+                  "code": "review_context",
+                  "text": "Access restrictions alone do not establish who creates the content."
+                }
+              ],
+              "reported": {},
+              "sources": [
+                "https://osv.dev/vulnerability/GHSA-65pc-fj4g-8rjx",
+                "https://osv.dev/vulnerability/PYSEC-2026-215"
+              ],
+              "inputOrigin": {
+                "kind": "r5.input.input",
+                "file": "app.py",
+                "line": 7
+              },
+              "advisoryLabels": [
+                "MEDIUM"
+              ],
+              "exploitability": "not_assessed",
+              "scope": "."
+            }
+          },
+          "relatedLocations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "requirements.txt"
+                },
+                "region": {
+                  "startLine": 2
+                }
+              },
+              "id": 1,
+              "message": {
+                "text": "Package declaration"
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "app.py"
+                },
+                "region": {
+                  "startLine": 7
+                }
+              },
+              "id": 2,
+              "message": {
+                "text": "Possible input source"
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "app.py"
+                          },
+                          "region": {
+                            "startLine": 11
+                          }
+                        },
+                        "message": {
+                          "text": "app"
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "app.py"
+                          },
+                          "region": {
+                            "startLine": 12
+                          }
+                        },
+                        "message": {
+                          "text": "app.preview"
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "app.py"
+                          },
+                          "region": {
+                            "startLine": 8
+                          }
+                        },
+                        "message": {
+                          "text": "formatting.display_name"
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "formatting.py"
+                          },
+                          "region": {
+                            "startLine": 5
+                          }
+                        },
+                        "message": {
+                          "text": "idna.encode"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-25645",
+          "ruleIndex": 2,
+          "level": "warning",
+          "message": {
+            "text": "requests 2.32.4 matches CVE-2026-25645. Review priority is medium. No reviewed function mapping covers this package, advisory and version. Review published fix versions 2.33.0. Check compatibility before adopting one."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "requirements.txt"
+                },
+                "region": {
+                  "startLine": 4
+                }
+              }
+            }
+          ],
+          "partialFingerprints": {
+            "r5FindingId/v1": "d7b5ffb69f9759db7fa1100f"
+          },
+          "properties": {
+            "r5": {
+              "threat": {
+                "kev": "not_listed",
+                "listed": [],
+                "epss_cve": "CVE-2026-25645",
+                "epss": 0.00301,
+                "percentile": 0.24211,
+                "epss_date": "2026-12-19",
+                "kev_date": "2026-12-18",
+                "current_at_scan": true,
+                "scored_aliases": 1,
+                "cve_count": 1
+              },
+              "intelligence": {
+                "CVE-2026-25645": {
+                  "percentile": 0.24211,
+                  "epss": 0.00301
+                }
+              },
+              "priority": "medium",
+              "reachability": "unknown",
+              "reason": "no_mapping",
+              "rationale": [
+                {
+                  "code": "severity",
+                  "text": "The highest recognised advisory severity is medium."
+                },
+                {
+                  "code": "insufficient_evidence",
+                  "text": "Keep the baseline priority until coverage improves."
+                }
+              ],
+              "reported": {},
+              "sources": [
+                "https://osv.dev/vulnerability/GHSA-gc5v-m9x4-r6x2",
+                "https://osv.dev/vulnerability/PYSEC-2026-2275"
+              ],
+              "inputOrigin": null,
+              "advisoryLabels": [
+                "MEDIUM"
+              ],
+              "exploitability": "not_assessed",
+              "scope": "."
+            }
+          }
+        }
+      ],
+      "properties": {
+        "r5": {
+          "scan_id": "e16e4df2296d46eaa6ed90265cc21dd5",
+          "verification_id": null,
+          "created_utc": "2026-12-19T20:17:48.344657+00:00",
+          "updated_utc": "2026-12-19T20:17:48.507529+00:00",
+          "catalog": {
+            "source": "OSV PyPI",
+            "schema": 1,
+            "source_sha256": "cb16b58c1ea89587bc2d6288c72ff77547e91506b9eb29deb786f5a11d10d422",
+            "latest_record_modified": "2026-12-19T08:30:03.453603951Z",
+            "records": 26695,
+            "entries": 31898,
+            "withdrawn_skipped": 648,
+            "packages": 13893,
+            "feeds": [
+              {
+                "type": "kev",
+                "sha256": "995789d1d2691cf7b98643f2a1bf927ad3aeb4bc507d8ffbdd6b7907c1268bd1",
+                "records": 1861,
+                "published": "2026-12-18T19:46:51.5617Z",
+                "version": "2026.12.18"
+              },
+              {
+                "type": "epss",
+                "sha256": "3601cd2e367391ef13140862d4aedd6c5b7d39a1f99270f7ff4d6d130a00d920",
+                "records": 430779,
+                "model_version": "v2026.06.15",
+                "published": "2026-12-19T12:00:20Z"
+              }
+            ],
+            "built_utc": "2026-12-19T08:59:44.303461+00:00",
+            "revision": "54a2e8d4c1ccf5e28432bc548382b5ddebeebe9f39ea29a11c3fd340a41caf77"
+          },
+          "strategy": null,
+          "summary": {
+            "reachability": {
+              "reachable": 1,
+              "no_path_found": 1,
+              "unknown": 1
+            },
+            "priorities": {
+              "low": 0,
+              "medium": 2,
+              "high": 0,
+              "critical": 1,
+              "review": 0
+            },
+            "packages": 3,
+            "unresolved": 0,
+            "version_matches": 3,
+            "packages_with_matches": 3,
+            "transitive": 0,
+            "incomplete_advisory_data": 0,
+            "missing_dependency_edges": 0,
+            "warning_count": 1
+          },
+          "conclusion": "No verification job attached. Proposed changes have not been evaluated in this report.",
+          "limits": "Static reachability cannot establish exploitability. A tested alternative does not change the original project."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+{
+  "aiohttp": [
+    "aiohttp"
+  ],
+  "anyio": [
+    "anyio"
+  ],
+  "asgiref": [
+    "asgiref"
+  ],
+  "attrs": [
+    "attr",
+    "attrs"
+  ],
+  "babel": [
+    "babel"
+  ],
+  "bcrypt": [
+    "bcrypt"
+  ],
+  "beautifulsoup4": [
+    "bs4"
+  ],
+  "bleach": [
+    "bleach"
+  ],
+  "bokeh": [
+    "bokeh"
+  ],
+  "boto3": [
+    "boto3"
+  ],
+  "botocore": [
+    "botocore"
+  ],
+  "bottle": [
+    "bottle"
+  ],
+  "brotli": [
+    "brotli"
+  ],
+  "brotlicffi": [
+    "brotlicffi"
+  ],
+  "celery": [
+    "celery"
+  ],
+  "certifi": [
+    "certifi"
+  ],
+  "cffi": [
+    "cffi"
+  ],
+  "chardet": [
+    "chardet"
+  ],
+  "charset-normalizer": [
+    "charset_normalizer"
+  ],
+  "click": [
+    "click"
+  ],
+  "cloudpickle": [
+    "cloudpickle"
+  ],
+  "colorama": [
+    "colorama"
+  ],
+  "cryptography": [
+    "cryptography"
+  ],
+  "cycler": [
+    "cycler"
+  ],
+  "dash": [
+    "dash"
+  ],
+  "django": [
+    "django"
+  ],
+  "docutils": [
+    "docutils"
+  ],
+  "fastapi": [
+    "fastapi"
+  ],
+  "filelock": [
+    "filelock"
+  ],
+  "flask": [
+    "flask"
+  ],
+  "fonttools": [
+    "fontTools"
+  ],
+  "fpdf": [
+    "fpdf"
+  ],
+  "grpcio": [
+    "grpc"
+  ],
+  "gunicorn": [
+    "gunicorn"
+  ],
+  "h11": [
+    "h11"
+  ],
+  "h2": [
+    "h2"
+  ],
+  "httpcore": [
+    "httpcore"
+  ],
+  "httpx": [
+    "httpx"
+  ],
+  "idna": [
+    "idna"
+  ],
+  "ipython": [
+    "IPython"
+  ],
+  "itsdangerous": [
+    "itsdangerous"
+  ],
+  "jinja2": [
+    "jinja2"
+  ],
+  "joblib": [
+    "joblib"
+  ],
+  "jsonschema": [
+    "jsonschema"
+  ],
+  "keras": [
+    "keras"
+  ],
+  "lxml": [
+    "lxml"
+  ],
+  "mako": [
+    "mako"
+  ],
+  "markdown": [
+    "markdown"
+  ],
+  "markdownify": [
+    "markdownify"
+  ],
+  "markupsafe": [
+    "markupsafe"
+  ],
+  "matplotlib": [
+    "matplotlib"
+  ],
+  "mistune": [
+    "mistune"
+  ],
+  "multidict": [
+    "multidict"
+  ],
+  "networkx": [
+    "networkx"
+  ],
+  "notebook": [
+    "notebook"
+  ],
+  "numba": [
+    "numba"
+  ],
+  "numpy": [
+    "numpy"
+  ],
+  "openai": [
+    "openai"
+  ],
+  "opencv-python": [
+    "cv2"
+  ],
+  "openpyxl": [
+    "openpyxl"
+  ],
+  "orjson": [
+    "orjson"
+  ],
+  "packaging": [
+    "packaging"
+  ],
+  "pandas": [
+    "pandas"
+  ],
+  "paramiko": [
+    "paramiko"
+  ],
+  "pillow": [
+    "PIL"
+  ],
+  "pip": [
+    "pip"
+  ],
+  "platformdirs": [
+    "platformdirs"
+  ],
+  "pluggy": [
+    "pluggy"
+  ],
+  "psycopg2": [
+    "psycopg2"
+  ],
+  "pydantic": [
+    "pydantic"
+  ],
+  "pydantic-core": [
+    "pydantic_core"
+  ],
+  "pygments": [
+    "pygments"
+  ],
+  "pyjwt": [
+    "jwt"
+  ],
+  "pymongo": [
+    "pymongo"
+  ],
+  "pymupdf": [
+    "fitz",
+    "pymupdf"
+  ],
+  "pyopenssl": [
+    "OpenSSL"
+  ],
+  "pysocks": [
+    "socks"
+  ],
+  "pytest": [
+    "pytest"
+  ],
+  "python-dateutil": [
+    "dateutil"
+  ],
+  "python-dotenv": [
+    "dotenv"
+  ],
+  "python-jose": [
+    "jose"
+  ],
+  "python-multipart": [
+    "multipart",
+    "python_multipart"
+  ],
+  "pytz": [
+    "pytz"
+  ],
+  "pyyaml": [
+    "yaml"
+  ],
+  "redis": [
+    "redis"
+  ],
+  "reportlab": [
+    "reportlab"
+  ],
+  "requests": [
+    "requests"
+  ],
+  "rich": [
+    "rich"
+  ],
+  "rsa": [
+    "rsa"
+  ],
+  "scikit-learn": [
+    "sklearn"
+  ],
+  "scipy": [
+    "scipy"
+  ],
+  "scrapy": [
+    "scrapy"
+  ],
+  "seaborn": [
+    "seaborn"
+  ],
+  "setuptools": [
+    "setuptools"
+  ],
+  "six": [
+    "six"
+  ],
+  "sqlalchemy": [
+    "sqlalchemy"
+  ],
+  "starlette": [
+    "starlette"
+  ],
+  "streamlit": [
+    "streamlit"
+  ],
+  "sympy": [
+    "sympy"
+  ],
+  "tenacity": [
+    "tenacity"
+  ],
+  "tensorflow": [
+    "tensorflow"
+  ],
+  "thrift": [
+    "thrift"
+  ],
+  "toml": [
+    "toml"
+  ],
+  "tornado": [
+    "tornado"
+  ],
+  "tqdm": [
+    "tqdm"
+  ],
+  "transformers": [
+    "transformers"
+  ],
+  "twisted": [
+    "twisted"
+  ],
+  "urllib3": [
+    "urllib3"
+  ],
+  "uvicorn": [
+    "uvicorn"
+  ],
+  "virtualenv": [
+    "virtualenv"
+  ],
+  "waitress": [
+    "waitress"
+  ],
+  "watchdog": [
+    "watchdog"
+  ],
+  "wcwidth": [
+    "wcwidth"
+  ],
+  "websockets": [
+    "websockets"
+  ],
+  "werkzeug": [
+    "werkzeug"
+  ],
+  "wheel": [
+    "wheel"
+  ],
+  "xlsxwriter": [
+    "xlsxwriter"
+  ],
+  "yarl": [
+    "yarl"
+  ],
+  "zipp": [
+    "zipp"
+  ]
+}

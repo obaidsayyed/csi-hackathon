@@ -1,0 +1,9 @@
+ATLAS REVIEW V2   /   OFFLINE FIXES DEMO
+
+1. Extract this entire package into a fresh, short path. Close the previous Ultron X server (Ctrl+C).
+2. Use Windows x64 with Python 3.12 x64. Start Docker Desktop with Linux containers. The local image python:3.12-slim is required. If absent, run docker pull python:3.12-slim once online before the demo.
+3. Double-click START_ATLAS.bat. This selects the separate offline Atlas wheel cache only for this session. The original START_ULTRON_X.bat and original demo cache are unchanged.
+4. Upload Atlas-Review-v2.zip in this folder, leaving the inner ZIP compressed. Start a fresh scan. Do not upload the complete application or restore the previous Atlas scan.
+5. In Fixes choose Balanced, then Verify in Docker. Reselect the same project ZIP if prompted. Allow time for the baseline and up to 16 candidate runs. Do not install the historical dependencies on your host.
+
+Recorded static scan and offline dependency resolution are under atlas-evidence. No container execution was available when packaging. No test pass or recommendation is claimed. The two KEV findings share one CVE. The sole unknown is the certifi trust store. The bundled catalog and cache offer no upgrade candidate for orjson, so residual findings are expected. Results describe this fixture and these versions only.

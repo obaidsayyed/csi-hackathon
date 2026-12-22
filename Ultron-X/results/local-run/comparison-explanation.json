@@ -1,0 +1,140 @@
+{
+  "engine": "deterministic",
+  "model": null,
+  "reason": "requested",
+  "finding_id": "34730f67767b240ec94da530",
+  "topics": [
+    "verification",
+    "action"
+  ],
+  "verification_id": "b062dfae4a13484994bb0ec985fd1b1d",
+  "text": "idna 3.10 matches CVE-2026-45409. Ultron X assigned high review priority. A static call path reaches a reviewed API. Runtime conditions remain unverified. No fix recommended. Verification is incomplete or no candidate qualified (docker unavailable). No test result is available for the baseline or any proposed change. Check that Docker is running locally with the Linux image loaded, then verify again. Review published fix versions 3.15. Check compatibility before adopting one. Static reachability cannot establish exploitability. A tested alternative does not change the original project.",
+  "evidence": {
+    "finding_id": "34730f67767b240ec94da530",
+    "advisory_id": "CVE-2026-45409",
+    "package": "idna",
+    "version": "3.10",
+    "scope": ".",
+    "severity_labels": [
+      "MEDIUM"
+    ],
+    "threat": {
+      "kev": "not_listed",
+      "listed": [],
+      "epss_cve": "CVE-2026-45409",
+      "epss": 0.00441,
+      "percentile": 0.39918,
+      "epss_date": "2026-12-19",
+      "kev_date": "2026-12-18",
+      "current_at_scan": true,
+      "scored_aliases": 1,
+      "cve_count": 1
+    },
+    "classification": "reachable",
+    "priority": "high",
+    "reason": "A static call path reaches a reviewed API. Runtime conditions remain unverified.",
+    "rationale": [
+      {
+        "code": "severity",
+        "text": "The highest recognised advisory severity is medium."
+      },
+      {
+        "code": "supported_call",
+        "text": "The application has a supported path to the mapped API."
+      },
+      {
+        "code": "input_observed",
+        "text": "A possible input source flows to the relevant argument. Its owner is unverified."
+      },
+      {
+        "code": "external_content",
+        "text": "User reports outside content. A staff login does not change its origin."
+      }
+    ],
+    "answers": {
+      "exposure": "staff",
+      "input_control": "external"
+    },
+    "input_origin": {
+      "kind": "r5.input.input",
+      "file": "app.py",
+      "line": 18
+    },
+    "call_path": [
+      {
+        "kind": "script",
+        "symbol": "app",
+        "file": "app.py",
+        "line": 17
+      },
+      {
+        "kind": "local_call",
+        "file": "app.py",
+        "line": 18,
+        "symbol": "app.display_domain",
+        "defined_in": "app.py",
+        "definition_line": 9
+      },
+      {
+        "kind": "affected_call",
+        "file": "app.py",
+        "line": 10,
+        "symbol": "idna.encode"
+      }
+    ],
+    "manifest": {
+      "path": "requirements.txt",
+      "line": 3,
+      "specifier": "==3.10",
+      "role": "declared",
+      "version": "3.10"
+    },
+    "action": "Review published fix versions 3.15. Check compatibility before adopting one.",
+    "sources": [
+      "https://osv.dev/vulnerability/GHSA-65pc-fj4g-8rjx",
+      "https://osv.dev/vulnerability/PYSEC-2026-215"
+    ],
+    "questions": {
+      "exposure": {
+        "prompt": "Who can use this feature in the deployed application?",
+        "choices": [
+          "public",
+          "staff",
+          "local",
+          "unknown"
+        ]
+      },
+      "input_control": {
+        "prompt": "Who creates the input, including content forwarded by staff?",
+        "choices": [
+          "external",
+          "internal",
+          "fixed",
+          "unknown"
+        ]
+      }
+    }
+  },
+  "questions": {
+    "exposure": {
+      "prompt": "Who can use this feature in the deployed application?",
+      "choices": [
+        "public",
+        "staff",
+        "local",
+        "unknown"
+      ]
+    },
+    "input_control": {
+      "prompt": "Who creates the input, including content forwarded by staff?",
+      "choices": [
+        "external",
+        "internal",
+        "fixed",
+        "unknown"
+      ]
+    }
+  },
+  "next_question": null,
+  "limits": "Static reachability cannot establish exploitability. A tested alternative does not change the original project."
+}

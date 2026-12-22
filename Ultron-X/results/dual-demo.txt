@@ -1,0 +1,52 @@
+
+1. Check the three reachability outcomes
+   reading 
+   source_analysis 
+Initial completed scan in 188 ms
+Local snapshot 2026-12-19T08:59:44.303461+00:00
+  CVE-2026-45409 idna reachable
+  CVE-2020-14343 pyyaml no_path_found
+  CVE-2026-25645 requests unknown
+Five reports written to <work>/smoke-demo/coverage
+
+2. Clarify the deployment and request verification
+   queued 
+   source_analysis 
+Reported scenario {'exposure': 'staff', 'input_control': 'external'}
+idna priority medium -> high
+User reports outside content. A staff login does not change its origin.
+Candidates generated 3
+   reading 
+
+Explanation from deterministic requested
+idna 3.10 matches CVE-2026-45409. Ultron X assigned high review priority. A static call path reaches a reviewed API. Runtime conditions remain unverified. The highest recognised advisory severity is medium. User reports outside content. A staff login does not change its origin. These answers changed the priority from medium to high. KEV not listed   /   EPSS 0.441% (percentile 39.92)   /   Global 30-day estimate as of 2026-12-19. Possible input enters at app.py:18. You reported staff access and external content. Static reachability cannot establish exploitability. A tested alternative does not change the original project.
+
+Baseline and candidate environments
+  baseline original | unverified | no test result
+    Reasons: docker_unavailable
+  plan-01 certifi 2026.11.20 | unverified | no test result
+    Version projection only. Remaining: ['idna/CVE-2026-45409']
+    Reasons: docker_unavailable
+  plan-02 idna 3.22 | unverified | no test result
+    Version projection only. Remaining: ['certifi/CVE-2026-144304']
+    Reasons: docker_unavailable
+  plan-03 certifi 2026.11.20, idna 3.22 | unverified | no test result
+    Version projection only. Remaining: []
+    Reasons: docker_unavailable
+
+Original files unchanged: True
+UNVERIFIED. No fix recommended.
+Blockers: docker_unavailable
+Start local Docker with Linux containers and preload python:3.12-slim.
+See docs/PHASE3.md. No project test ran on the host.
+
+3. Export the original findings with the recorded comparison
+
+Explanation from deterministic requested
+idna 3.10 matches CVE-2026-45409. Ultron X assigned high review priority. A static call path reaches a reviewed API. Runtime conditions remain unverified. No fix recommended. Verification is incomplete or no candidate qualified (docker unavailable). No test result is available for the baseline or any proposed change. Check that Docker is running locally with the Linux image loaded, then verify again. Review published fix versions 3.15. Check compatibility before adopting one. Static reachability cannot establish exploitability. A tested alternative does not change the original project.
+Five reports written to <work>/smoke-demo/07-remediation
+
+Elapsed 553 ms. First completed scan 188 ms.
+Docker sample acceptance False | Ollama used False
+Full automated timing target remains unverified.
+Saved run <work>/smoke-demo

@@ -1,0 +1,20 @@
+{'reachability': {'reachable': 13, 'no_path_found': 0, 'unknown': 1}, 'priorities': {'low': 0, 'medium': 5, 'high': 2, 'critical': 3, 'review': 4}, 'packages': 9, 'unresolved': 0, 'version_matches': 14, 'packages_with_matches': 6, 'transitive': 0, 'incomplete_advisory_data': 0, 'missing_dependency_edges': 0, 'warning_count': 2}
+brotli CVE-2025-6176 reachable not_listed
+brotli CVE-2026-111497 reachable listed
+brotlicffi CVE-2026-111497 reachable listed
+certifi CVE-2026-144304 unknown not_listed
+idna CVE-2024-3651 reachable not_listed
+idna CVE-2026-45409 reachable not_listed
+orjson CVE-2026-111182 reachable not_listed
+orjson CVE-2026-111186 reachable not_listed
+orjson CVE-2026-111189 reachable not_listed
+orjson CVE-2026-120506 reachable not_listed
+werkzeug CVE-2026-21860 reachable not_listed
+werkzeug CVE-2025-66221 reachable not_listed
+werkzeug CVE-2026-27199 reachable not_listed
+werkzeug CVE-2026-102598 reachable not_listed
+missing [] plans 16 no upgrade ['orjson']
+scope .
+Input issue None
+Payload size 11918888
+Offline pip resolution ['baseline', 'plan-01', 'plan-02', 'plan-03', 'plan-04', 'plan-05', 'plan-06', 'plan-07', 'plan-08', 'plan-09', 'plan-10', 'plan-11', 'plan-12', 'plan-13', 'plan-14', 'plan-15', 'plan-16']

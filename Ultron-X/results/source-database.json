@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "catalog_sha256": "cb16b58c1ea89587bc2d6288c72ff77547e91506b9eb29deb786f5a11d10d422",
+  "osv_sha256": "dfb08dad910d4e32770ab3b558a041416025f46bd2c9787c0a19c4b47adb66ca",
+  "rules_sha256": "62bafdb2d38887fd11fd61c88e4371ed5a27dd5e7f8edbfe819c96d283143761",
+  "packages": 119,
+  "conditions": 80,
+  "direct_rules": 31,
+  "fact_pairs": 27805,
+  "advisories": 26695
+}

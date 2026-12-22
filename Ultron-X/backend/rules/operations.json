@@ -1,0 +1,656 @@
+[
+  {
+    "package": "pillow",
+    "source": "GHSA-22hg-r758-rrw9",
+    "area": "MIC frame counting",
+    "condition": "Check for MIC files with embedded TIFF frames and frame count access."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-24rc-8hj2-v98c",
+    "area": "BMP decoding",
+    "condition": "Check whether compressed BMP images are decoded and how their resource usage is bounded."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-254f-3936-288h",
+    "area": "PDF processing",
+    "condition": "Check Pillow PDF parsing, page operations and append workflows. Review other PDF libraries separately."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-f2g6-542v-9j58",
+    "area": "PDF processing",
+    "condition": "Check Pillow PDF parsing, page operations and append workflows. Review other PDF libraries separately."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-mrfp-p49p-3hf2",
+    "area": "PDF processing",
+    "condition": "Check Pillow PDF parsing, page operations and append workflows. Review other PDF libraries separately."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-p4wg-p73j-c528",
+    "area": "PDF processing",
+    "condition": "Check Pillow PDF parsing, page operations and append workflows. Review other PDF libraries separately."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-r73j-pqj5-w3x7",
+    "area": "PDF processing",
+    "condition": "Check Pillow PDF parsing, page operations and append workflows. Review other PDF libraries separately."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-jjj6-mw9f-p565",
+    "area": "PDF processing",
+    "condition": "Check Pillow PDF parsing, page operations and append workflows. Review other PDF libraries separately."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-332p-7hrc-92wf",
+    "area": "TIFF image output",
+    "condition": "Check TIFF metadata processing and whether the libtiff writer is used. Check format, encoder settings and the source of the image data.",
+    "symbols": [
+      "PIL.Image.Image.save"
+    ],
+    "argument": "",
+    "mode": "save",
+    "format": "TIFF"
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-xcvg-w56q-r89m",
+    "area": "TIFF image output",
+    "condition": "Check TIFF metadata processing and whether the libtiff writer is used. Check format, encoder settings and the source of the image data.",
+    "symbols": [
+      "PIL.Image.Image.save"
+    ],
+    "argument": "",
+    "mode": "save",
+    "format": "TIFF"
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-pchr-8j38-3x4p",
+    "area": "TIFF image output",
+    "condition": "Check TIFF metadata processing and whether the libtiff writer is used. Check format, encoder settings and the source of the image data.",
+    "symbols": [
+      "PIL.Image.Image.save"
+    ],
+    "argument": "",
+    "mode": "save",
+    "format": "TIFF"
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-xvh5-g6gv-559v",
+    "area": "TIFF image output",
+    "condition": "Check TIFF metadata processing and whether the libtiff writer is used. Check format, encoder settings and the source of the image data.",
+    "symbols": [
+      "PIL.Image.Image.save"
+    ],
+    "argument": "",
+    "mode": "save",
+    "format": "TIFF"
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-462x-pgg6-55fp",
+    "area": "TIFF and EXIF input",
+    "condition": "Check TIFF tiles, tags and EXIF processing. Confirm the native codecs in the actual installation."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-c6hw-5grf-ff96",
+    "area": "TIFF and EXIF input",
+    "condition": "Check TIFF tiles, tags and EXIF processing. Confirm the native codecs in the actual installation."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-q45j-58j2-45rg",
+    "area": "TIFF and EXIF input",
+    "condition": "Check TIFF tiles, tags and EXIF processing. Confirm the native codecs in the actual installation."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-wqgw-9xfh-qf2g",
+    "area": "TIFF and EXIF input",
+    "condition": "Check TIFF tiles, tags and EXIF processing. Confirm the native codecs in the actual installation."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-5xm2-6676-qcp9",
+    "area": "PNG metadata and animation",
+    "condition": "Review PNG metadata, frame decoding and any untrusted input sources."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-g4qv-2jxx-769h",
+    "area": "PNG metadata and animation",
+    "condition": "Review PNG metadata, frame decoding and any untrusted input sources."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-65qm-jvmh-6pqg",
+    "area": "GIF frame processing",
+    "condition": "Review seeking through GIF frames and handling of size limits."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-74r2-7ff9-mjj2",
+    "area": "GIF image input",
+    "condition": "Review comment processing when opening GIF files. Confirm the file format and input origin. An unrestricted open alone does not identify the decoder.",
+    "symbols": [
+      "PIL.Image.open"
+    ],
+    "argument": "fp",
+    "mode": "open",
+    "format": "GIF"
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-78g4-xqwv-q3g8",
+    "area": "JPEG 2000 input",
+    "condition": "Review JPEG 2000 decoding and the OpenJPEG version installed with the library."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-vjc4-5qp5-m44j",
+    "area": "JPEG 2000 input",
+    "condition": "Review JPEG 2000 decoding and the OpenJPEG version installed with the library."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-fc9g-5qg7-mf45",
+    "area": "GIF image output",
+    "condition": "Check whether the application preserves GIF comments during export. Check format, encoder settings and the source of the image data.",
+    "symbols": [
+      "PIL.Image.Image.save"
+    ],
+    "argument": "",
+    "mode": "save",
+    "format": "GIF"
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-g7cr-3p24-7wf7",
+    "area": "JPEG image output",
+    "condition": "Review metadata passed to the JPEG encoder. Check format, encoder settings and the source of the image data.",
+    "symbols": [
+      "PIL.Image.Image.save"
+    ],
+    "argument": "",
+    "mode": "save",
+    "format": "JPEG"
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-gg2r-wvfm-q9rx",
+    "area": "MSP input",
+    "condition": "Review any MSP input and the size limits applied before decoding."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-j4m9-6w36-pw47",
+    "area": "Font rendering",
+    "condition": "Review FreeType rendering with a nonzero stroke width. Confirm the font and rendering options."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-jg86-v3jv-hrpm",
+    "area": "PDF image output",
+    "condition": "Review multi-page PDF export and the number of pages. Check format, encoder settings and the source of the image data.",
+    "symbols": [
+      "PIL.Image.Image.save"
+    ],
+    "argument": "",
+    "mode": "save",
+    "format": "PDF"
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-rfgq-q3w2-pmv2",
+    "area": "Palette conversion",
+    "condition": "Check the palette and image mode supplied for quantization.",
+    "symbols": [
+      "PIL.Image.Image.quantize"
+    ],
+    "argument": "",
+    "mode": "method"
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-vx6w-vv9f-6gvg",
+    "area": "EPS rendering",
+    "condition": "Check whether EPS rendering uses an external interpreter. Review input ownership and scaling."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-w889-685w-c8fh",
+    "area": "EPS rendering",
+    "condition": "Check whether EPS rendering uses an external interpreter. Review input ownership and scaling."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-wjx4-4jcj-g98j",
+    "area": "Font processing",
+    "condition": "Check font handling and the source of character and font data."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-cfh3-3jmp-rvhc",
+    "area": "PSD input",
+    "condition": "Check whether Photoshop data is loaded and which component controls it."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-pwv6-vv43-88gr",
+    "area": "PSD input",
+    "condition": "Check whether Photoshop data is loaded and which component controls it."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-whj4-6x5x-4v2j",
+    "area": "FITS input",
+    "condition": "Review compression and size limits on FITS images."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-8v84-f9pq-wr9x",
+    "area": "PCF font import",
+    "condition": "Review PCF font origin and collection limits.",
+    "symbols": [
+      "PIL.PcfFontFile.PcfFontFile"
+    ],
+    "argument": "fp",
+    "mode": "first"
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-5x94-69rx-g8h2",
+    "area": "Bitmap font compilation",
+    "condition": "Check whether bitmap fonts are compiled. Creating a blank image alone does not establish this."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-45hq-cxwh-f6vc",
+    "area": "BDF font import",
+    "condition": "Review BDF font origin and dimensions before importing.",
+    "symbols": [
+      "PIL.BdfFontFile.BdfFontFile"
+    ],
+    "argument": "fp",
+    "mode": "first"
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-phj9-mv4w-65pm",
+    "area": "GD image input",
+    "condition": "Check GD image dimensions before decoding.",
+    "symbols": [
+      "PIL.GdImageFile.open"
+    ],
+    "argument": "fp",
+    "mode": "first"
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-4x4j-2g7c-83w6",
+    "area": "Windows image viewer",
+    "condition": "Check viewer integration on Windows and whether filenames come from outside the application."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-6r8x-57c9-28j4",
+    "area": "Cropping and pasting",
+    "condition": "Review image bounds and coordinate sources. A call does not establish the required values.",
+    "symbols": [
+      "PIL.Image.Image.crop",
+      "PIL.Image.Image.paste"
+    ],
+    "argument": "",
+    "mode": "method"
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-9hw9-ch79-4vh6",
+    "area": "Colour management",
+    "condition": "Check colour profile transforms and output image mode compatibility."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-xj96-63gp-2gmr",
+    "area": "Rank filtering",
+    "condition": "Review rank filter sizes and input dimensions. Constructing a filter does not prove its application."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-27h8-gf7j-v5hc",
+    "area": "Rank filtering",
+    "condition": "Review rank filter sizes and input dimensions. Constructing a filter does not prove its application."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-62p4-gmf7-7g93",
+    "area": "McIDAS imagery",
+    "condition": "Review usage of memory-mapped McIDAS imagery and its source."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-fj7v-r99m-22gq",
+    "area": "TGA image output",
+    "condition": "Review TGA compression and output settings. Check format, encoder settings and the source of the image data.",
+    "symbols": [
+      "PIL.Image.Image.save"
+    ],
+    "argument": "",
+    "mode": "save",
+    "format": "TGA"
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-4558-3h8r-v8xp",
+    "area": "Packed palette input",
+    "condition": "Review packed two-bit or four-bit palette decoding and the source mode."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-58r4-6rv3-gfh8",
+    "area": "Morphology operations",
+    "condition": "Check for zero-width inputs to image morphology operations."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-5x8w-8jj5-q52h",
+    "area": "FlashPix processing",
+    "condition": "Review FlashPix image decoding and any embedded JPEG content."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-7mwm-ghpf-9vrm",
+    "area": "Image transformation",
+    "condition": "Check the transformation type and size limits. Runtime allocation conditions remain unknown.",
+    "symbols": [
+      "PIL.Image.Image.transform"
+    ],
+    "argument": "size",
+    "mode": "first"
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-8g5g-8vmr-9782",
+    "area": "JPEG input",
+    "condition": "Check JPEG decoding and which codec build is deployed."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-xgh8-jp6q-p5x8",
+    "area": "XBM image input",
+    "condition": "Review XBM header processing. Confirm the file format and input origin. An unrestricted open alone does not identify the decoder.",
+    "symbols": [
+      "PIL.Image.open"
+    ],
+    "argument": "fp",
+    "mode": "open",
+    "format": "XBM"
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-p8hx-v2p6-rp84",
+    "area": "MPO and DCX frame changes",
+    "condition": "Check multi-frame image seeking and per-frame dimension handling."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-g842-9rc4-69pw",
+    "area": "Spider image input",
+    "condition": "Check frame seeking in Spider images and decoded image dimensions."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-v9pv-5gc8-w2m6",
+    "area": "Multi-frame image input",
+    "condition": "Check image mode changes across frames."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-4rm8-3hmm-39fg",
+    "area": "Native image arithmetic",
+    "condition": "Check which native image operations run and review the linked advisory for their conditions."
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-3j72-p6qg-6xp7",
+    "area": "TAR member access",
+    "condition": "Check member selection when opening image resources from TAR files.",
+    "symbols": [
+      "PIL.TarIO.TarIO"
+    ],
+    "argument": "tarfile",
+    "mode": "first"
+  },
+  {
+    "package": "pillow",
+    "source": "GHSA-9v9v-9qvf-h2hj",
+    "area": "Windows metafiles",
+    "condition": "Check the deployment platform and whether WMF or EMF content is rendered."
+  },
+  {
+    "package": "certifi",
+    "source": "GHSA-6q48-6c7w-9gw2",
+    "area": "Certificate trust store",
+    "condition": "Confirm which certificate bundle is loaded for TLS verification. Retrieving the path alone does not prove that a certificate was accepted."
+  },
+  {
+    "package": "urllib3",
+    "source": "GHSA-qccp-gfcp-xxvc",
+    "area": "Proxy redirects",
+    "condition": "Review proxy settings and whether headers can travel across origins during redirects."
+  },
+  {
+    "package": "urllib3",
+    "source": "GHSA-2xpw-w6gg-jr37",
+    "area": "HTTP response decompression",
+    "condition": "Check response decoding, streaming, redirect handling and the limits in the actual HTTP client."
+  },
+  {
+    "package": "urllib3",
+    "source": "GHSA-38jv-5279-wg99",
+    "area": "HTTP response decompression",
+    "condition": "Check response decoding, streaming, redirect handling and the limits in the actual HTTP client."
+  },
+  {
+    "package": "urllib3",
+    "source": "GHSA-gm62-xv2j-4w53",
+    "area": "HTTP response decompression",
+    "condition": "Check response decoding, streaming, redirect handling and the limits in the actual HTTP client."
+  },
+  {
+    "package": "urllib3",
+    "source": "GHSA-48p4-8xcf-vxj5",
+    "area": "Browser transport",
+    "condition": "Confirm whether the browser or Node.js transport is used. Review the redirect policy for that runtime."
+  },
+  {
+    "package": "urllib3",
+    "source": "GHSA-pq67-6m6q-mj2v",
+    "area": "Redirect configuration",
+    "condition": "Check redirect and retry settings at the pool and request levels."
+  },
+  {
+    "package": "urllib3",
+    "source": "GHSA-8988-9cw3-xx77",
+    "area": "HTTPS proxies",
+    "condition": "Review the proxy and TLS configuration of the deployed HTTP client."
+  },
+  {
+    "package": "urllib3",
+    "source": "GHSA-vxq7-64xx-v4gw",
+    "area": "Chunked responses",
+    "condition": "Check streaming and chunked response reads. A dependency edge cannot confirm a response path."
+  },
+  {
+    "package": "requests",
+    "source": "GHSA-9hjg-9r4m-mvj7",
+    "area": "Credential file lookup",
+    "condition": "Check whether automatic account lookup is enabled. An ordinary HTTP call alone does not establish this.",
+    "symbols": [
+      "requests.utils.get_netrc_auth"
+    ],
+    "argument": "url",
+    "mode": "first"
+  },
+  {
+    "package": "requests",
+    "source": "GHSA-gc5v-m9x4-r6x2",
+    "area": "Packaged resource extraction",
+    "condition": "Check whether resources are loaded from an archive and extracted locally. Ordinary network calls are insufficient evidence.",
+    "symbols": [
+      "requests.utils.extract_zipped_paths"
+    ],
+    "argument": "path",
+    "mode": "first"
+  },
+  {
+    "package": "brotli",
+    "source": "GHSA-2qfp-q593-8484",
+    "area": "Brotli decompression",
+    "condition": "Review decoded response sizes and the origin of compressed input. Compression alone does not call the decoder.",
+    "symbols": [
+      "brotli.decompress",
+      "brotli.Decompressor.process"
+    ],
+    "argument": "",
+    "mode": "positional"
+  },
+  {
+    "package": "brotli",
+    "source": "GHSA-9v8h-qqgm-4m35",
+    "area": "Brotli decompression",
+    "condition": "Review decoded response sizes and the origin of compressed input. Compression alone does not call the decoder.",
+    "symbols": [
+      "brotli.decompress",
+      "brotli.Decompressor.process"
+    ],
+    "argument": "",
+    "mode": "positional"
+  },
+  {
+    "package": "brotlicffi",
+    "source": "GHSA-9v8h-qqgm-4m35",
+    "area": "Brotli decompression",
+    "condition": "Confirm the linked decoder version and source of compressed input.",
+    "symbols": [
+      "brotlicffi.decompress",
+      "brotlicffi.Decompressor.process"
+    ],
+    "argument": "",
+    "mode": "positional"
+  },
+  {
+    "package": "orjson",
+    "source": "PYSEC-2026-4403",
+    "area": "JSON input",
+    "condition": "Review the data type and origin. Check the linked advisory for required runtime conditions.",
+    "symbols": [
+      "orjson.loads"
+    ],
+    "argument": "",
+    "mode": "positional"
+  },
+  {
+    "package": "orjson",
+    "source": "PYSEC-2026-4404",
+    "area": "JSON output",
+    "condition": "Review the data type and origin. Check the linked advisory for required runtime conditions.",
+    "symbols": [
+      "orjson.dumps"
+    ],
+    "argument": "",
+    "mode": "positional"
+  },
+  {
+    "package": "orjson",
+    "source": "PYSEC-2026-4405",
+    "area": "JSON input",
+    "condition": "Review the data type and origin. Check the linked advisory for required runtime conditions.",
+    "symbols": [
+      "orjson.loads"
+    ],
+    "argument": "",
+    "mode": "positional"
+  },
+  {
+    "package": "orjson",
+    "source": "PYSEC-2026-4406",
+    "area": "JSON output",
+    "condition": "Review the data type and origin. Check the linked advisory for required runtime conditions.",
+    "symbols": [
+      "orjson.dumps"
+    ],
+    "argument": "",
+    "mode": "positional"
+  },
+  {
+    "package": "pyjwt",
+    "source": "GHSA-8wjv-2p76-3863",
+    "area": "Token parsing",
+    "condition": "Review the source and permitted size of token headers.",
+    "symbols": [
+      "jwt.decode",
+      "jwt.api_jwt.decode"
+    ],
+    "argument": "jwt",
+    "mode": "first"
+  },
+  {
+    "package": "python-multipart",
+    "source": "GHSA-v9pg-7xvm-68hf",
+    "area": "Multipart form parsing",
+    "condition": "Review accepted request sizes and the origin of content length values.",
+    "symbols": [
+      "python_multipart.parse_form",
+      "python_multipart.multipart.parse_form",
+      "multipart.parse_form",
+      "multipart.multipart.parse_form"
+    ],
+    "argument": "headers",
+    "mode": "first"
+  },
+  {
+    "package": "jinja2",
+    "source": "GHSA-h5c8-rqwp-cp95",
+    "area": "HTML attribute rendering",
+    "condition": "Review the source of attribute names. Calls from a template may be invisible to Python analysis.",
+    "symbols": [
+      "jinja2.filters.do_xmlattr"
+    ],
+    "argument": "d",
+    "mode": "second"
+  },
+  {
+    "package": "jinja2",
+    "source": "GHSA-h75v-3vvj-5mfj",
+    "area": "HTML attribute rendering",
+    "condition": "Review the source of attribute names. Calls from a template may be invisible to Python analysis.",
+    "symbols": [
+      "jinja2.filters.do_xmlattr"
+    ],
+    "argument": "d",
+    "mode": "second"
+  },
+  {
+    "package": "aiohttp",
+    "source": "GHSA-v6wp-4m6f-gcjg",
+    "area": "URL normalization",
+    "condition": "Check middleware registration and permitted redirect destinations.",
+    "symbols": [
+      "aiohttp.web.normalize_path_middleware",
+      "aiohttp.web_middlewares.normalize_path_middleware"
+    ],
+    "argument": "",
+    "mode": "method"
+  }
+]

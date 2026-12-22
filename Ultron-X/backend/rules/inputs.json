@@ -1,0 +1,85 @@
+{
+  "rules": [
+    {
+      "id": "r5.input.input",
+      "languages": [
+        "python"
+      ],
+      "message": "Review the origin of this application input.",
+      "severity": "INFO",
+      "pattern": "input(...)"
+    },
+    {
+      "id": "r5.input.sys-stdin-read",
+      "languages": [
+        "python"
+      ],
+      "message": "Review the origin of this application input.",
+      "severity": "INFO",
+      "pattern": "sys.stdin.read(...)"
+    },
+    {
+      "id": "r5.input.sys-stdin-readline",
+      "languages": [
+        "python"
+      ],
+      "message": "Review the origin of this application input.",
+      "severity": "INFO",
+      "pattern": "sys.stdin.readline(...)"
+    },
+    {
+      "id": "r5.input.flask-request-get_json",
+      "languages": [
+        "python"
+      ],
+      "message": "Review the origin of this application input.",
+      "severity": "INFO",
+      "pattern": "flask.request.get_json(...)"
+    },
+    {
+      "id": "r5.input.flask-request-get_data",
+      "languages": [
+        "python"
+      ],
+      "message": "Review the origin of this application input.",
+      "severity": "INFO",
+      "pattern": "flask.request.get_data(...)"
+    },
+    {
+      "id": "r5.input.flask-request-form-get",
+      "languages": [
+        "python"
+      ],
+      "message": "Review the origin of this application input.",
+      "severity": "INFO",
+      "pattern": "flask.request.form.get(...)"
+    },
+    {
+      "id": "r5.input.flask-request-args-get",
+      "languages": [
+        "python"
+      ],
+      "message": "Review the origin of this application input.",
+      "severity": "INFO",
+      "pattern": "flask.request.args.get(...)"
+    },
+    {
+      "id": "r5.input.flask-request-files-get",
+      "languages": [
+        "python"
+      ],
+      "message": "Review the origin of this application input.",
+      "severity": "INFO",
+      "pattern": "flask.request.files.get(...)"
+    },
+    {
+      "id": "r5.input.flask-request-values-get",
+      "languages": [
+        "python"
+      ],
+      "message": "Review the origin of this application input.",
+      "severity": "INFO",
+      "pattern": "flask.request.values.get(...)"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "mode": "pip_dry_run_only",
+  "tests_executed": false,
+  "snapshot": "7a12332fc4c6ebc36a7d9d9edade67e7713b68f25e05a01af3eafad7a65c967a",
+  "environments": [
+    {
+      "id": "baseline",
+      "resolved": {
+        "certifi": "2026.5.20",
+        "idna": "3.10"
+      },
+      "version_matches": [
+        "certifi/CVE-2026-144304",
+        "idna/CVE-2026-45409"
+      ],
+      "status": "unverified"
+    },
+    {
+      "id": "plan-01",
+      "resolved": {
+        "certifi": "2026.11.20",
+        "idna": "3.10"
+      },
+      "version_matches": [
+        "idna/CVE-2026-45409"
+      ],
+      "status": "unverified"
+    },
+    {
+      "id": "plan-02",
+      "resolved": {
+        "certifi": "2026.5.20",
+        "idna": "3.22"
+      },
+      "version_matches": [
+        "certifi/CVE-2026-144304"
+      ],
+      "status": "unverified"
+    },
+    {
+      "id": "plan-03",
+      "resolved": {
+        "certifi": "2026.11.20",
+        "idna": "3.22"
+      },
+      "version_matches": [],
+      "status": "unverified"
+    }
+  ],
+  "linux_test_tools": {
+    "pytest": "9.2.0",
+    "pluggy": "1.7.0",
+    "iniconfig": "2.3.1",
+    "packaging": "26.4",
+    "pygments": "2.21.0"
+  }
+}

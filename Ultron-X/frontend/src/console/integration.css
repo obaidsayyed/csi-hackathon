@@ -1,0 +1,493 @@
+/* Spatial canvas and the existing evidence panels share the same typography. */
+:root {
+  --fg: var(--ink);
+  --muted: var(--secondary);
+  --heading: 22px;
+  --title: 24px;
+  --small-title: 16px;
+  --caption: 13px;
+  scroll-padding-top: 0;
+}
+[hidden] {
+  display: none !important;
+}
+.studioTop .wordmark {
+  white-space: nowrap;
+  font-size: 21px;
+}
+.screenTitle {
+  left: 235px;
+}
+.studioTop .tools {
+  margin-left: auto;
+}
+#workspace {
+  outline: none;
+}
+#workspace .welcome,
+#workspace .jobStrip,
+.contextHint {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 9;
+  padding: 12px 20px;
+  text-align: center;
+}
+#workspace .welcome {
+  top: 62%;
+  width: max-content;
+  max-width: 93%;
+  border-radius: 26px;
+  padding: 18px 25px;
+}
+.welcome h2 {
+  display: block;
+  font-size: 21px;
+  margin: 0;
+}
+.welcome p {
+  margin: 4px auto 12px;
+}
+.welcome .actions,
+.contextHint,
+.jobStrip {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+.welcome .actions {
+  margin: 0;
+}
+.welcome .button {
+  font-size: 14px;
+  padding: 9px 14px;
+}
+#workspace .jobStrip {
+  top: 17%;
+  background: var(--surface);
+  border-radius: 20px;
+  max-width: 86%;
+  width: max-content;
+  z-index: 12;
+}
+.jobStrip button,
+.seal b,
+.live button,
+.modal button,
+.callout button {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.contextHint {
+  bottom: 16%;
+  padding: 5px;
+  max-width: 95%;
+  width: max-content;
+}
+.contextHint button,
+.jobStrip button {
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 12px;
+  color: var(--link);
+}
+#workspace .comparison {
+  display: grid;
+  gap: 6px;
+  border-radius: 20px;
+  padding: 12px;
+}
+.comparison .inline {
+  justify-content: center;
+}
+.seal {
+  max-width: min(650px, 90vw);
+  text-align: center;
+}
+.seal code,
+.seal small {
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.flow {
+  width: max-content;
+  flex-direction: row;
+  margin: 0;
+}
+.flow > * {
+  margin: 0;
+}
+.dial {
+  cursor: pointer;
+}
+.offlineControl {
+  text-align: center;
+}
+.modal.questions {
+  width: min(780px, 95vw);
+}
+.modal.questions #context > h2 {
+  display: none;
+}
+.modal.sheet {
+  justify-self: center;
+  gap: 14px;
+  max-width: 100vw;
+  align-self: end;
+  overflow: auto;
+}
+.modal.sheet > * {
+  flex-shrink: 0;
+  min-width: 0;
+}
+.modal.sheet .modal-header {
+  background: var(--surface);
+  cursor: default;
+  top: -12px;
+}
+.modal .actions {
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: flex-start;
+  margin: 10px 0;
+}
+.modal section,
+.modal #overview {
+  margin: 8px 0;
+  padding: 0;
+  scroll-margin: 65px;
+  min-height: 0;
+}
+.modal .live .assumptions,
+.modal .live .row,
+.modal .live .timeline,
+.modal .live .drop,
+.modal .live .evidence,
+.modal .live .stack,
+.modal .summary,
+.modal .history,
+.modal .graph,
+.modal .comparison {
+  position: static;
+  transform: none;
+}
+.modal .live .stack,
+.modal .evidenceFlow,
+.modal .stack,
+.modal .evidenceFlow > div {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.modal .panel,
+.modal .summary,
+.modal .live .stack {
+  height: auto;
+  max-height: none;
+}
+.modal .panel {
+  padding: 16px;
+  border-radius: 18px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.modal .split {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.modal .split > * {
+  min-width: 0;
+}
+.modal p,
+.modal .live p {
+  font-size: 14px;
+  line-height: 1.5;
+  text-wrap: wrap;
+}
+.modal .table-wrap {
+  overflow: auto;
+  max-height: 52vh;
+}
+.modal table {
+  min-width: 750px;
+  width: 100%;
+}
+.modal .filter-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.modal .filter-row > * {
+  flex: 1;
+  min-width: min(150px, 100%);
+}
+.modal .panel.flush {
+  padding: 0;
+  overflow: hidden;
+}
+.modal .history {
+  display: block;
+  max-height: 46vh;
+  overflow-y: auto;
+}
+.modal .actions,
+.modal legend,
+.modal .segments,
+.modal input,
+.modal select,
+.modal code,
+.modal textarea,
+.modal .row {
+  max-width: 100%;
+}
+.modal .segments {
+  flex-wrap: wrap;
+}
+.modal .segments button {
+  min-width: 0;
+}
+.modal .btn,
+.modal .button {
+  height: auto;
+  min-height: 36px;
+}
+.modal pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 50vh;
+  overflow: auto;
+}
+.modal .live details {
+  overflow-wrap: anywhere;
+}
+.modal .planGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(225px, 100%), 1fr));
+  gap: 12px;
+}
+.modal .planGrid .panel {
+  width: auto;
+}
+.modal .planGrid button.candidate-main {
+  display: block;
+  text-align: left;
+  width: 100%;
+}
+.modal .preview .viewport {
+  height: 42vh;
+  max-height: 42vh;
+}
+.modal .viewport > div > div {
+  max-width: 100%;
+}
+.modal .inset {
+  overflow-wrap: anywhere;
+}
+.modal .summary {
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.modal .summary .gauge {
+  max-width: 88px;
+}
+.modal .summary .identity {
+  max-width: 100%;
+}
+.modal #preview,
+.modal #scan,
+.modal #context,
+.modal #impact,
+.modal #findings {
+  display: block;
+}
+.callout {
+  max-height: 55dvh;
+  overflow: auto;
+}
+.callout select {
+  max-width: 100%;
+  background: var(--surface);
+  margin-top: 8px;
+  padding: 6px;
+  border-radius: 8px;
+}
+.callout .miniPath {
+  overflow: auto;
+}
+.readout .scanlabel {
+  max-width: 180px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.readout {
+  white-space: normal;
+  text-align: left;
+}
+.tileLabel b {
+  overflow-wrap: anywhere;
+  white-space: normal;
+  max-height: 64px;
+  overflow: hidden;
+}
+@media (max-width: 1080px) {
+  .studioTop .wordmark {
+    font-size: 17px;
+  }
+  .studioIdentity {
+    gap: 6px;
+  }
+  .screenTitle {
+    display: none;
+  }
+}
+@media (max-width: 899px) {
+  .modal .split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .modal.sheet {
+    max-width: 100vw;
+  }
+  .welcome .button {
+    padding: 7px 11px;
+    font-size: 13px;
+  }
+  #workspace .welcome {
+    padding: 13px 14px;
+    top: 58%;
+  }
+  .contextHint {
+    bottom: 22%;
+  }
+  #workspace .jobStrip {
+    top: 24%;
+  }
+  #workspace .comparison {
+    top: 17%;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 6px 12px;
+    white-space: nowrap;
+  }
+  #workspace .comparison .inline {
+    display: none;
+  }
+  #workspace .comparison small {
+    font-size: 11px;
+  }
+  .modal .summary .stats {
+    flex-wrap: wrap;
+  }
+}
+@media (max-height: 670px) {
+  #workspace .welcome {
+    top: 48%;
+    max-height: 33%;
+    overflow: auto;
+  }
+  #workspace .welcome p {
+    display: none;
+  }
+  .contextHint {
+    bottom: 22%;
+  }
+}
+/* Keep inherited document spacing out of the full-screen workspace and toast portal. */
+#root section:not(.modal section),
+.dock {
+  margin: 0;
+}
+.steps a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+footer.dock {
+  flex-wrap: nowrap;
+}
+.dockGroup {
+  min-width: 0;
+}
+@media (max-width: 460px) {
+  .dockGroup,
+  .dockGroup > div,
+  .dockGroup > div > span {
+    gap: 0;
+  }
+  .dock button,
+  .dock button.textTool,
+  .dock button.next {
+    width: clamp(28px, 9.5vw, 38px);
+    min-width: 0;
+    padding: 0;
+  }
+  .steps a {
+    gap: 2px;
+  }
+}
+footer.dock {
+  flex-direction: row;
+  align-items: center;
+  width: max-content;
+}
+.popover {
+  display: grid;
+  gap: 4px;
+  padding: 8px;
+  width: min(216px, 94vw);
+}
+.popover button {
+  display: flex;
+  justify-content: flex-start;
+  width: 100%;
+  height: auto;
+  padding: 10px 14px;
+}
+.dock .next.primary {
+  background: var(--blue);
+  color: white;
+}
+@media (max-width: 899px) {
+  .dock button.next {
+    color: var(--ink);
+  }
+  .dock button.next.primary {
+    color: white;
+  }
+}
+@media (max-height: 740px) and (min-width: 900px) {
+  #workspace .welcome {
+    top: 59%;
+    padding: 12px;
+  }
+  .welcome p {
+    margin: 2px auto 6px;
+  }
+  .welcome .actions {
+    margin: 0;
+  }
+}
+@media (max-width: 899px) and (max-height: 720px) {
+  .steps {
+    top: 52px;
+  }
+  .counters,
+  .dimensions {
+    top: 105px;
+  }
+  .contextHint {
+    bottom: 25%;
+  }
+  #workspace .jobStrip {
+    top: 27%;
+  }
+  #workspace .comparison {
+    top: 21%;
+  }
+}

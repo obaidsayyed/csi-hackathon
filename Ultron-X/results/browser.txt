@@ -1,0 +1,32 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> r5-islands@1.0.0 test:browser
+> playwright test
+
+[WebServer] INFO:     Started server process [401]
+[WebServer] INFO:     Waiting for application startup.
+[WebServer] INFO:     Application startup complete.
+[WebServer] INFO:     Uvicorn running on http://127.0.0.1:4199 (Press CTRL+C to quit)
+
+Running 11 tests using 1 worker
+
+(node:403) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 tests/workflow.spec.ts:27:1 › empty state, ZIP scan, three classes, context sequence, evidence and saved answers (2.1s)
+  ✓   2 tests/workflow.spec.ts:63:1 › real folder picker, source-only change, invalid ZIP and zero matches (1.8s)
+  ✓   3 tests/workflow.spec.ts:93:1 › single finding, fallback polling, paging, repeated scopes and filters (2.3s)
+  ✓   4 tests/workflow.spec.ts:116:1 › demo, verification link, assistant, all exports, history and invalidation (5.6s)
+  ✓   5 tests/workflow.spec.ts:181:1 › manual exploration, resume, reduced motion, report previews and settings (2.1s)
+  ✓   6 tests/workflow.spec.ts:202:1 › WebGL world, bridge travel, escape, camera queue, map and reduced motion (18.4s)
+  ✓   7 tests/workflow.spec.ts:223:1 › reload needs re-selection, changed revision refused, new run recovers (7.0s)
+  ✓   8 tests/workflow.spec.ts:253:1 › cancel real job, then drag a valid ZIP, reset demo without deleting prior history (2.4s)
+  ✓   9 tests/workflow.spec.ts:285:1 › desktop fallback completes without WebGL (791ms)
+UI_TIMING {"view":"compact 390x844","preload_ms":null,"first_ms":567,"elapsed_ms":2918,"worker_ms":[13,8,9],"human_wait_ms":0,"engines":["deterministic","deterministic"],"tested":0,"decision":"unverified","blockers":["docker_unavailable"],"first_under_5s":true,"full_target_met":null}
+  ✓  10 tests/workflow.spec.ts:298:1 › scripted local UI benchmark | 05 then 07 | staff + external (3.8s)
+  ✓  11 tests/workflow.spec.ts:388:1 › WebGL avatar click and real automatic archive travel without duplicate scans (1.7s)
+[WebServer] INFO:     Shutting down
+[WebServer] INFO:     Waiting for application shutdown.
+[WebServer] INFO:     Application shutdown complete.
+[WebServer] INFO:     Finished server process [401]
+
+  11 passed (51.9s)
